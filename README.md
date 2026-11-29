@@ -24,10 +24,10 @@ All 27 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Updated |
 |---|---|---|---|
+| chase5ws.github.io | Personal profile README \| Show my tech stack (Python/JavaScript) and development focus | Private | 2026-11-30 · [README](https://chase5ws.com/#readme-chase5ws.github.io) |
 | 2026\_asc\_discord\_bot | Modular Discord RPG bot: leveling, economy, mini-games, PvP and Web3 wallet/NFT verification. Licensed per server. | Private | 2026-11-30 |
 | 2026\_asc\_web3\_ipfs | — | Private | 2026-11-30 · [README](https://chase5ws.com/#readme-2026_asc_web3_ipfs) |
 | 2026\_claude\_easy\_mcp | MCP server for shared memory, handoffs & lessons across Claude Code, Codex and Cursor, with built-in skills and web tools. Deploys to Railway. | Private | 2026-11-30 · [README](https://chase5ws.com/#readme-2026_claude_easy_mcp) |
-| chase5ws.github.io | Personal profile README \| Show my tech stack (Python/JavaScript) and development focus | Private | 2026-11-29 · [README](https://chase5ws.com/#readme-chase5ws.github.io) |
 | 2026\_hsinchu\_policy\_hackathon | 2026 Hsinchu Policy Hackathon demo: traffic co-governance platform × Hsinchu app, plus an AI local guide. Static site. | Private | 2026-11-29 · [README](https://chase5ws.com/#readme-2026_hsinchu_policy_hackathon) |
 | 2026\_tool\_meshcentral | 自架 MeshCentral 遠端控制伺服器（Mac mini + Cloudflare Tunnel），一個後台管理多台電腦 | Private | 2026-11-29 · [README](https://chase5ws.com/#readme-2026_tool_meshcentral) |
 | 2026-nlp\_keyword\_crawler | GossipKeeper (capstone): Django trending-topics forum with web scraping, jieba, keyword search and word clouds. | Private | 2026-11-29 · [README](https://chase5ws.com/#readme-2026-nlp_keyword_crawler) |
