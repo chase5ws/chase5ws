@@ -24,13 +24,13 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Updated |
 |---|---|---|---|
-| 2026\_claude\_easy\_mcp | MCP server for shared memory, handoffs & lessons across Claude Code, Codex and Cursor, with built-in skills and web tools. Deploys to Railway. | Private | 2026-12-02 · [README](https://chase5ws.com/#readme-2026_claude_easy_mcp) |
+| 2026\_asc\_discord\_bot | Modular Discord RPG bot: leveling, economy, mini-games, PvP and Web3 wallet/NFT verification. Licensed per server. | Private | 2026-12-02 |
+| 2026\_tool\_meshcentral | 自架 MeshCentral 遠端控制伺服器（Mac mini + Cloudflare Tunnel），一個後台管理多台電腦 | Private | 2026-12-02 |
 | 2026\_finance\_fcn\_app | FCN 連結標的小工具：Bloomberg 代碼檢驗、期初定價追蹤、新聞與財報 | Private | 2026-12-02 · [README](https://chase5ws.com/#readme-2026_finance_fcn_app) |
+| 2026\_claude\_easy\_mcp | MCP server for shared memory, handoffs & lessons across Claude Code, Codex and Cursor, with built-in skills and web tools. Deploys to Railway. | Private | 2026-12-02 · [README](https://chase5ws.com/#readme-2026_claude_easy_mcp) |
 | 2026\_ai\_it\_assistant | Mac mini 本機全螢幕 AI 工作看板 | Private | 2026-12-02 · [README](https://chase5ws.com/#readme-2026_ai_it_assistant) |
 | 2026\_portfolio\_works | 作品集靜態展示網站 works.chase5ws.com：分類展示各作品如何運作與教學 | Private | 2026-12-02 · [README](https://chase5ws.com/#readme-2026_portfolio_works) |
-| 2026\_asc\_discord\_bot | Modular Discord RPG bot: leveling, economy, mini-games, PvP and Web3 wallet/NFT verification. Licensed per server. | Private | 2026-12-02 |
 | 2026-nlp\_keyword\_crawler | GossipKeeper (capstone): Django trending-topics forum with web scraping, jieba, keyword search and word clouds. | Private | 2026-12-02 · [README](https://chase5ws.com/#readme-2026-nlp_keyword_crawler) |
-| 2026\_tool\_meshcentral | 自架 MeshCentral 遠端控制伺服器（Mac mini + Cloudflare Tunnel），一個後台管理多台電腦 | Private | 2026-12-02 |
 | 2026\_asc\_web3\_ipfs | — | Private | 2026-12-01 · [README](https://chase5ws.com/#readme-2026_asc_web3_ipfs) |
 | 2026\_google\_custom\_your\_chrome | Chrome live-wallpaper new tab (MV3): video, GIF, image, YouTube and animated backgrounds, with draggable widgets. | Private | 2026-12-01 · [README](https://chase5ws.com/#readme-2026_google_custom_your_chrome) |
 | 2026\_asc\_web3\_website | ASC / CatSamurai NFT dApp on Polygon: wallet connect, mint, reveal, equip, marketplace and ASC token swap. EN/ZH. | Private | 2026-12-01 · [README](https://chase5ws.com/#readme-2026_asc_web3_website) |
