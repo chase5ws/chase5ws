@@ -26,8 +26,8 @@ All 24 projects; open any README on [chase5ws.com](https://chase5ws.com).
 |---|---|---|---|
 | 2026\_asc\_discord\_bot | Modular Discord RPG bot: leveling, economy, mini-games, PvP and Web3 wallet/NFT verification. Licensed per server. | Private | 2026-12-04 · [README](https://chase5ws.com/#readme-2026_asc_discord_bot) |
 | 2026\_claude\_easy\_mcp | MCP server for shared memory, handoffs & lessons across Claude Code, Codex and Cursor, with built-in skills and web tools. Deploys to Railway. | Private | 2026-12-04 · [README](https://chase5ws.com/#readme-2026_claude_easy_mcp) |
-| 2026\_web3\_solidity\_smart\_contract | Four contracts: points vault, NFT, accessories and accessory marketplace. | Private | 2026-12-04 · [README](https://chase5ws.com/#readme-2026_web3_solidity_smart_contract) |
 | 2026\_asc\_web3\_ipfs | — | Private | 2026-12-04 · [README](https://chase5ws.com/#readme-2026_asc_web3_ipfs) |
+| 2026\_web3\_solidity\_smart\_contract | Four contracts: points vault, NFT, accessories and accessory marketplace. | Private | 2026-12-04 · [README](https://chase5ws.com/#readme-2026_web3_solidity_smart_contract) |
 | 2026\_google\_custom\_your\_chrome | Chrome live-wallpaper new tab (MV3): video, GIF, image, YouTube and animated backgrounds, with draggable widgets. | Private | 2026-12-04 · [README](https://chase5ws.com/#readme-2026_google_custom_your_chrome) |
 | 2026\_line\_gosubar\_helper | Auto-posts Google Docs schedules to GOSU BAR as LINE cards, with scheduled publishing. Node.js + Playwright on Railway. | Private | 2026-12-04 · [README](https://chase5ws.com/#readme-2026_line_gosubar_helper) |
 | 2026-nlp\_keyword\_crawler | GossipKeeper (capstone): Django trending-topics forum with web scraping, jieba, keyword search and word clouds. | Private | 2026-12-04 · [README](https://chase5ws.com/#readme-2026-nlp_keyword_crawler) |
