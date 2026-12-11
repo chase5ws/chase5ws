@@ -20,10 +20,11 @@ Thanks for stopping by.
 
 <!-- works:start -->
 
-All 25 projects; open any README on [chase5ws.com](https://chase5ws.com).
+All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Updated |
 |---|---|---|---|
+| 2026\_tool\_gemini\_ctl | Control the Gemini Mac app from the command line and over MCP | Private | 2026-12-11 · [README](https://chase5ws.com/#readme-2026_tool_gemini_ctl) |
 | 2026\_claude\_easy\_mcp | MCP server for shared memory, handoffs & lessons across Claude Code, Codex and Cursor, with built-in skills and web tools. Deploys to Railway. | Private | 2026-12-11 · [README](https://chase5ws.com/#readme-2026_claude_easy_mcp) |
 | 2026\_asc\_discord\_bot | Modular Discord RPG bot: leveling, economy, mini-games, PvP and Web3 wallet/NFT verification. Licensed per server. | Private | 2026-12-11 · [README](https://chase5ws.com/#readme-2026_asc_discord_bot) |
 | 2026\_tool\_meshcentral | 自架 MeshCentral 遠端控制伺服器（Mac mini + Cloudflare Tunnel），一個後台管理多台電腦 | Private | 2026-12-11 |
