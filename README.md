@@ -24,6 +24,7 @@ All 25 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Updated |
 |---|---|---|---|
+| 2026\_google\_form\_limiter | Multi-org Google Forms quota manager: seat caps, auto open/close, ranking and waitlist emails. Node.js + SQLite on Railway. | Private | 2026-12-15 · [README](https://chase5ws.com/#readme-2026_google_form_limiter) |
 | 2026\_asc\_discord\_bot | Modular Discord RPG bot: leveling, economy, mini-games, PvP and Web3 wallet/NFT verification. Licensed per server. | Private | 2026-12-15 · [README](https://chase5ws.com/#readme-2026_asc_discord_bot) |
 | 2026\_asc\_web3\_ipfs | — | Private | 2026-12-15 · [README](https://chase5ws.com/#readme-2026_asc_web3_ipfs) |
 | 2026-nlp\_keyword\_crawler | GossipKeeper (capstone): Django trending-topics forum with web scraping, jieba, keyword search and word clouds. | Private | 2026-12-14 · [README](https://chase5ws.com/#readme-2026-nlp_keyword_crawler) |
@@ -37,7 +38,6 @@ All 25 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | 2026\_asc\_web3\_website | ASC / CatSamurai NFT dApp on Polygon: wallet connect, mint, reveal, equip, marketplace and ASC token swap. EN/ZH. | Private | 2026-12-05 · [README](https://chase5ws.com/#readme-2026_asc_web3_website) |
 | 2026\_web3\_solidity\_smart\_contract | Four contracts: points vault, NFT, accessories and accessory marketplace. | Private | 2026-12-05 · [README](https://chase5ws.com/#readme-2026_web3_solidity_smart_contract) |
 | 2026\_hsinchu\_policy\_hackathon | 2026 Hsinchu Policy Hackathon demo: traffic co-governance platform × Hsinchu app, plus an AI local guide. Static site. | Private | 2026-12-04 · [README](https://chase5ws.com/#readme-2026_hsinchu_policy_hackathon) |
-| 2026\_google\_form\_limiter | Multi-org Google Forms quota manager: seat caps, auto open/close, ranking and waitlist emails. Node.js + SQLite on Railway. | Private | 2026-12-02 · [README](https://chase5ws.com/#readme-2026_google_form_limiter) |
 | 2023\_discord\_python\_auto\_api\_speaker | Sends scheduled Discord messages loaded from Excel. | Private | 2026-11-27 · [README](https://chase5ws.com/#readme-2023_discord_python_auto_api_speaker) |
 | 2024\_discord\_javascript\_channel\_sync | Node.js Discord bot that syncs messages, images and edits across channels. | Private | 2026-11-27 · [README](https://chase5ws.com/#readme-2024_discord_javascript_channel_sync) |
 | 2024\_web3\_solidity\_asc\_smart\_contract | AscCatSamurai NFT whitelist contract (Solidity 0.8.20, OpenZeppelin v5), ERC721/ERC1155. | Private | 2026-11-26 · [README](https://chase5ws.com/#readme-2024_web3_solidity_asc_smart_contract) |
