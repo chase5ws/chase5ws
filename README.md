@@ -24,13 +24,13 @@ All 27 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Updated |
 |---|---|---|---|
-| 2026\_tool\_chrome\_outlook\_ui | Chrome extension: Outlook-style UI for YouTube and Facebook | Private | 2026-12-15 · [README](https://chase5ws.com/#readme-2026_tool_chrome_outlook_ui) |
-| 2026\_tradingview\_ui | Weekly 5 stocks: TradingView widgets, AI analysis, alerts | Private | 2026-12-15 · [README](https://chase5ws.com/#readme-2026_tradingview_ui) |
-| 2026\_claude\_easy\_mcp | MCP server for shared memory, handoffs & lessons across Claude Code, Codex and Cursor, with built-in skills and web tools. Deploys to Railway. | Private | 2026-12-15 · [README](https://chase5ws.com/#readme-2026_claude_easy_mcp) |
-| 2026\_asc\_discord\_bot | Modular Discord RPG bot: leveling, economy, mini-games, PvP and Web3 wallet/NFT verification. Licensed per server. | Private | 2026-12-15 · [README](https://chase5ws.com/#readme-2026_asc_discord_bot) |
+| 2026\_tradingview\_ui | Weekly 5 stocks: TradingView widgets, AI analysis, alerts | Private | 2026-12-16 · [README](https://chase5ws.com/#readme-2026_tradingview_ui) |
+| 2026\_claude\_easy\_mcp | MCP server for shared memory, handoffs & lessons across Claude Code, Codex and Cursor, with built-in skills and web tools. Deploys to Railway. | Private | 2026-12-16 · [README](https://chase5ws.com/#readme-2026_claude_easy_mcp) |
+| 2026\_asc\_discord\_bot | Modular Discord RPG bot: leveling, economy, mini-games, PvP and Web3 wallet/NFT verification. Licensed per server. | Private | 2026-12-16 · [README](https://chase5ws.com/#readme-2026_asc_discord_bot) |
+| 2026\_OwOlook | Chrome extension: Outlook-style UI for YouTube and Facebook | Public | 2026-12-16 · [README](https://chase5ws.com/#readme-2026_OwOlook) |
+| 2026\_asc\_web3\_ipfs | — | Private | 2026-12-16 · [README](https://chase5ws.com/#readme-2026_asc_web3_ipfs) |
+| 2026-nlp\_keyword\_crawler | GossipKeeper (capstone): Django trending-topics forum with web scraping, jieba, keyword search and word clouds. | Private | 2026-12-16 · [README](https://chase5ws.com/#readme-2026-nlp_keyword_crawler) |
 | 2026\_google\_form\_limiter | Multi-org Google Forms quota manager: seat caps, auto open/close, ranking and waitlist emails. Node.js + SQLite on Railway. | Private | 2026-12-15 · [README](https://chase5ws.com/#readme-2026_google_form_limiter) |
-| 2026\_asc\_web3\_ipfs | — | Private | 2026-12-15 · [README](https://chase5ws.com/#readme-2026_asc_web3_ipfs) |
-| 2026-nlp\_keyword\_crawler | GossipKeeper (capstone): Django trending-topics forum with web scraping, jieba, keyword search and word clouds. | Private | 2026-12-14 · [README](https://chase5ws.com/#readme-2026-nlp_keyword_crawler) |
 | 2026\_finance\_fcn\_app | FCN 連結標的小工具：Bloomberg 代碼檢驗、期初定價追蹤、新聞與財報 | Private | 2026-12-14 · [README](https://chase5ws.com/#readme-2026_finance_fcn_app) |
 | 2026\_myself\_web | — | Private | 2026-12-12 |
 | 2026\_tool\_gemini\_ctl | Control the Gemini Mac app from the command line and over MCP | Private | 2026-12-11 · [README](https://chase5ws.com/#readme-2026_tool_gemini_ctl) |
