@@ -24,8 +24,8 @@ All 27 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Updated |
 |---|---|---|---|
-| 2026-nlp\_keyword\_crawler | GossipKeeper (capstone): Django trending-topics forum with web scraping, jieba, keyword search and word clouds. | Private | 2026-12-16 · [README](https://chase5ws.com/#readme-2026-nlp_keyword_crawler) |
 | 2026\_asc\_discord\_bot | Modular Discord RPG bot: leveling, economy, mini-games, PvP and Web3 wallet/NFT verification. Licensed per server. | Private | 2026-12-16 · [README](https://chase5ws.com/#readme-2026_asc_discord_bot) |
+| 2026-nlp\_keyword\_crawler | GossipKeeper (capstone): Django trending-topics forum with web scraping, jieba, keyword search and word clouds. | Private | 2026-12-16 · [README](https://chase5ws.com/#readme-2026-nlp_keyword_crawler) |
 | 2026\_OwOlook | Chrome extension: Outlook-style UI for YouTube and Facebook | Public | 2026-12-16 · [README](https://chase5ws.com/#readme-2026_OwOlook) |
 | 2026\_claude\_easy\_mcp | MCP server for shared memory, handoffs & lessons across Claude Code, Codex and Cursor, with built-in skills and web tools. Deploys to Railway. | Private | 2026-12-16 · [README](https://chase5ws.com/#readme-2026_claude_easy_mcp) |
 | 2026\_tradingview\_ui | Weekly 5 stocks: TradingView widgets, AI analysis, alerts | Private | 2026-12-16 · [README](https://chase5ws.com/#readme-2026_tradingview_ui) |
