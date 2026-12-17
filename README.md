@@ -24,6 +24,7 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Updated |
 |---|---|---|---|
+| memoryhub-mcp | MCP server for shared memory, handoffs & lessons across Claude Code, Codex and Cursor, with built-in skills and web tools. Deploys to Railway. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
 | rfid-syncdesk | Tkinter app for bulk RFID user management: IPC config, Excel editing, Apache control and PHP backend sync. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-rfid-syncdesk) |
 | tabcanvas | Chrome live-wallpaper new tab (MV3): video, GIF, image, YouTube and animated backgrounds, with draggable widgets. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-tabcanvas) |
 | tooldock | — | Private | 2026-12-17 |
@@ -35,7 +36,6 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | multi-html-remote-desk | 自架 MeshCentral 遠端控制伺服器（Mac mini + Cloudflare Tunnel），一個後台管理多台電腦 | Private | 2026-12-17 |
 | pick5-weekly | Weekly 5 stocks: TradingView widgets, AI analysis, alerts | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-pick5-weekly) |
 | leaveslip-maker | Python GUI that generates leave forms from Excel templates and calculates leave duration automatically. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-leaveslip-maker) |
-| memoryhub-mcp | MCP server for shared memory, handoffs & lessons across Claude Code, Codex and Cursor, with built-in skills and web tools. Deploys to Railway. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
 | fcn-radar | FCN 連結標的小工具：Bloomberg 代碼檢驗、期初定價追蹤、新聞與財報 | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-fcn-radar) |
 | gemini-app-ai-link | Control the Gemini Mac app from the command line and over MCP | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-gemini-app-ai-link) |
 | foldermap-export | Tkinter tool that scans a folder recursively and exports a UTF-8 file list. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-foldermap-export) |
