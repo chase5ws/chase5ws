@@ -24,20 +24,20 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Updated |
 |---|---|---|---|
-| memoryhub-mcp | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on Railway. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
+| memoryhub-mcp | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on Railway. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
+| asc-cat-samurai-metadata | Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata) |
+| asc-cat-samurai-bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot) |
 | roadwork-map | Taiwan roadworks map showing freeway and city works near you; Node.js, Leaflet, open data. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-roadwork-map) |
 | azeroth-mbti | WoW MBTI quiz: 20 Azeroth scenarios pick your race and class, with shareable results. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-azeroth-mbti) |
 | owolook | Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included | Public | 2026-12-17 · [README](https://chase5ws.com/#readme-owolook) |
 | seatgate-forms | Google Forms quota manager with seat caps, auto open/close and waitlists; Node.js + SQLite. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-seatgate-forms) |
 | buzzscope | Read-only demo of trending headlines with jieba keywords and word clouds; Django. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-buzzscope) |
 | tabcanvas | Chrome new-tab live wallpaper with video, GIF, YouTube and a theme designer; MV3. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-tabcanvas) |
-| asc-cat-samurai-bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot) |
 | tooldock | Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js. | Private | 2026-12-17 |
 | pick5-weekly | Weekly five-stock picks with TradingView widgets, AI analysis and price alerts. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-pick5-weekly) |
 | multi-html-remote-desk | Self-hosted MeshCentral remote desk for many PCs; Mac mini + Cloudflare Tunnel. | Private | 2026-12-17 |
 | chiuchiu-shooter-x86 | Console airplane shooter in x86 assembly (MASM + Irvine32) with ASCII art and three modes. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-chiuchiu-shooter-x86) |
 | asc-free-allowlist-contract | Tutorial for the ASC ERC-721 allowlist mint contract; Solidity 0.8.20 + OpenZeppelin v5. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-asc-free-allowlist-contract) |
-| asc-cat-samurai-metadata | Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata) |
 | asc-cat-samurai-app | ASC NFT dApp on Polygon for minting, revealing, equipping and trading; vanilla JS. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-asc-cat-samurai-app) |
 | asc-cat-samurai-contracts | Four ASC contracts on Polygon: points vault, NFT, accessories and marketplace; Solidity. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-asc-cat-samurai-contracts) |
 | gemini-app-ai-link | Control the Gemini Mac app in the background via CLI and MCP; macOS Accessibility API. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-gemini-app-ai-link) |
