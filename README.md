@@ -24,6 +24,7 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Updated |
 |---|---|---|---|
+| memoryhub-mcp | MCP server for shared memory, handoffs & lessons across Claude Code, Codex and Cursor, with built-in skills and web tools. Deploys to Railway. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
 | asc-free-allowlist-contract | AscCatSamurai NFT whitelist contract (Solidity 0.8.20, OpenZeppelin v5), ERC721/ERC1155. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-asc-free-allowlist-contract) |
 | asc-cat-samurai-contracts | Four contracts: points vault, NFT, accessories and accessory marketplace. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-asc-cat-samurai-contracts) |
 | asc-cat-samurai-metadata | — | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata) |
@@ -48,7 +49,6 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | gemini-app-ai-link | Control the Gemini Mac app from the command line and over MCP | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-gemini-app-ai-link) |
 | pick5-weekly | Weekly 5 stocks: TradingView widgets, AI analysis, alerts | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-pick5-weekly) |
 | owolook | Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included | Public | 2026-12-17 · [README](https://chase5ws.com/#readme-owolook) |
-| memoryhub-mcp | MCP server for shared memory, handoffs & lessons across Claude Code, Codex and Cursor, with built-in skills and web tools. Deploys to Railway. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
 | tooldock | — | Private | 2026-12-17 |
 
 <!-- works:end -->
