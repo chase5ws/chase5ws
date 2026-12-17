@@ -24,13 +24,13 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Updated |
 |---|---|---|---|
+| asc-cat-samurai-bot | Modular Discord RPG bot: leveling, economy, mini-games, PvP and Web3 wallet/NFT verification. Licensed per server. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot) |
 | asc-cat-samurai-metadata | — | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata) |
 | buzzscope | GossipKeeper (capstone): Django trending-topics forum with web scraping, jieba, keyword search and word clouds. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-buzzscope) |
 | memoryhub-mcp | MCP server for shared memory, handoffs & lessons across Claude Code, Codex and Cursor, with built-in skills and web tools. Deploys to Railway. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
 | asc-free-allowlist-contract | AscCatSamurai NFT whitelist contract (Solidity 0.8.20, OpenZeppelin v5), ERC721/ERC1155. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-asc-free-allowlist-contract) |
 | asc-cat-samurai-contracts | Four contracts: points vault, NFT, accessories and accessory marketplace. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-asc-cat-samurai-contracts) |
 | asc-cat-samurai-app | ASC / CatSamurai NFT dApp on Polygon: wallet connect, mint, reveal, equip, marketplace and ASC token swap. EN/ZH. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-asc-cat-samurai-app) |
-| asc-cat-samurai-bot | Modular Discord RPG bot: leveling, economy, mini-games, PvP and Web3 wallet/NFT verification. Licensed per server. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot) |
 | chiuchiu-shooter-x86 | Airplane shooter game written in x86 assembly, for learning assembly. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-chiuchiu-shooter-x86) |
 | discord-mirrorsync | Node.js Discord bot that syncs messages, images and edits across channels. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-discord-mirrorsync) |
 | excel2discord-poster | Sends scheduled Discord messages loaded from Excel. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-excel2discord-poster) |
