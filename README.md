@@ -24,15 +24,16 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Updated |
 |---|---|---|---|
+| rfid-syncdesk | Tkinter app for bulk RFID user management: IPC config, Excel editing, Apache control and PHP backend sync. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-rfid-syncdesk) |
+| tabcanvas | Chrome live-wallpaper new tab (MV3): video, GIF, image, YouTube and animated backgrounds, with draggable widgets. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-tabcanvas) |
+| tooldock | — | Private | 2026-12-17 |
+| timesheet-charts | Tkinter tool that turns Excel timesheets into weighted charts and formatted reports. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-timesheet-charts) |
 | roadwork-map | 2026 Hsinchu Policy Hackathon demo: traffic co-governance platform × Hsinchu app, plus an AI local guide. Static site. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-roadwork-map) |
 | offboard-autoreply | Batch-processes data on departing employees: test data, processing and text export. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-offboard-autoreply) |
 | seatgate-forms | Multi-org Google Forms quota manager: seat caps, auto open/close, ranking and waitlist emails. Node.js + SQLite on Railway. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-seatgate-forms) |
 | owolook | Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included | Public | 2026-12-17 · [README](https://chase5ws.com/#readme-owolook) |
 | multi-html-remote-desk | 自架 MeshCentral 遠端控制伺服器（Mac mini + Cloudflare Tunnel），一個後台管理多台電腦 | Private | 2026-12-17 |
-| tooldock | — | Private | 2026-12-17 |
 | pick5-weekly | Weekly 5 stocks: TradingView widgets, AI analysis, alerts | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-pick5-weekly) |
-| timesheet-charts | Tkinter tool that turns Excel timesheets into weighted charts and formatted reports. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-timesheet-charts) |
-| tabcanvas | Chrome live-wallpaper new tab (MV3): video, GIF, image, YouTube and animated backgrounds, with draggable widgets. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-tabcanvas) |
 | leaveslip-maker | Python GUI that generates leave forms from Excel templates and calculates leave duration automatically. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-leaveslip-maker) |
 | memoryhub-mcp | MCP server for shared memory, handoffs & lessons across Claude Code, Codex and Cursor, with built-in skills and web tools. Deploys to Railway. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
 | fcn-radar | FCN 連結標的小工具：Bloomberg 代碼檢驗、期初定價追蹤、新聞與財報 | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-fcn-radar) |
@@ -49,6 +50,5 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | asc-cat-samurai-bot | Modular Discord RPG bot: leveling, economy, mini-games, PvP and Web3 wallet/NFT verification. Licensed per server. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot) |
 | asc-cat-samurai-contracts | Four contracts: points vault, NFT, accessories and accessory marketplace. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-asc-cat-samurai-contracts) |
 | asc-cat-samurai-app | ASC / CatSamurai NFT dApp on Polygon: wallet connect, mint, reveal, equip, marketplace and ASC token swap. EN/ZH. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-asc-cat-samurai-app) |
-| rfid-syncdesk | Tkinter app for bulk RFID user management: IPC config, Excel editing, Apache control and PHP backend sync. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-rfid-syncdesk) |
 
 <!-- works:end -->
