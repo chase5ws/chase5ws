@@ -24,9 +24,9 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Updated |
 |---|---|---|---|
+| memoryhub-mcp | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on Railway. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
 | asc-cat-samurai-bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot) |
 | asc-cat-samurai-metadata | Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata) |
-| memoryhub-mcp | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on Railway. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
 | roadwork-map | Taiwan roadworks map showing freeway and city works near you; Node.js, Leaflet, open data. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-roadwork-map) |
 | azeroth-mbti | WoW MBTI quiz: 20 Azeroth scenarios pick your race and class, with shareable results. | Private | 2026-12-17 · [README](https://chase5ws.com/#readme-azeroth-mbti) |
 | owolook | Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included | Public | 2026-12-17 · [README](https://chase5ws.com/#readme-owolook) |
