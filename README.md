@@ -24,6 +24,7 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Updated |
 |---|---|---|---|
+| memoryhub-mcp | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on Railway. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
 | asc-cat-samurai-bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot) |
 | azeroth-mbti | WoW MBTI quiz: 20 Azeroth scenarios pick your race and class, with shareable results. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-azeroth-mbti) |
 | discord-mirrorsync | Node.js Discord bot syncing messages, images and edits across channels; discord.js. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-discord-mirrorsync) |
@@ -49,6 +50,5 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | roadwork-map | Taiwan roadworks map showing freeway and city works near you; Node.js, Leaflet, open data. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-roadwork-map) |
 | foldermap-export | Tkinter tool that scans a folder recursively and exports a UTF-8 file list. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-foldermap-export) |
 | asc-free-allowlist-contract | Tutorial for the ASC ERC-721 allowlist mint contract; Solidity 0.8.20 + OpenZeppelin v5. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-asc-free-allowlist-contract) |
-| memoryhub-mcp | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on Railway. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
 
 <!-- works:end -->
