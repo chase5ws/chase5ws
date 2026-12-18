@@ -25,30 +25,30 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | Project | What it is | Source | Updated |
 |---|---|---|---|
 | asc-cat-samurai-bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot) |
-| asc-cat-samurai-app | ASC NFT dApp on Polygon for minting, revealing, equipping and trading; vanilla JS. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-cat-samurai-app) |
 | memoryhub-mcp | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on Railway. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
-| asc-cat-samurai-metadata | Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata) |
-| azeroth-mbti | WoW MBTI quiz: 20 Azeroth scenarios pick your race and class, with shareable results. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-azeroth-mbti) |
-| discord-mirrorsync | Node.js Discord bot syncing messages, images and edits across channels; discord.js. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-discord-mirrorsync) |
-| tooldock | Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js. | Private | 2026-12-18 |
-| owolook | Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included | Public | 2026-12-18 · [README](https://chase5ws.com/#readme-owolook) |
-| gemini-app-ai-link | Control the Gemini Mac app in the background via CLI and MCP; macOS Accessibility API. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-gemini-app-ai-link) |
-| excel2discord-poster | Python + Flask tool sending scheduled Discord messages loaded from Excel. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-excel2discord-poster) |
-| pick5-weekly | Weekly five-stock picks with TradingView widgets, AI analysis and price alerts. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-pick5-weekly) |
-| rfid-syncdesk | Tkinter app for bulk RFID user sync via Excel, IPC config and a PHP backend. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-rfid-syncdesk) |
-| seatgate-forms | Google Forms quota manager with seat caps, auto open/close and waitlists; Node.js + SQLite. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-seatgate-forms) |
-| leaveslip-maker | Python GUI generating leave forms from Excel templates with auto duration math. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-leaveslip-maker) |
-| offboard-autoreply | Python tool generating mailbox auto-replies for departing employees from Excel. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-offboard-autoreply) |
-| buzzscope | Read-only demo of trending headlines with jieba keywords and word clouds; Django. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-buzzscope) |
-| multi-html-remote-desk | Self-hosted MeshCentral remote desk for many PCs; Mac mini + Cloudflare Tunnel. | Private | 2026-12-18 |
-| assetsheet-auditor | Python + Tkinter tool for Excel IT asset inventory with dropdowns and auto reports. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-assetsheet-auditor) |
-| tabcanvas | Chrome new-tab live wallpaper with video, GIF, YouTube and a theme designer; MV3. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-tabcanvas) |
-| timesheet-charts | Tkinter tool that turns Excel timesheets into weighted charts and formatted reports. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-timesheet-charts) |
-| chiuchiu-shooter-x86 | Console airplane shooter in x86 assembly (MASM + Irvine32) with ASCII art and three modes. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-chiuchiu-shooter-x86) |
-| asc-cat-samurai-contracts | Four ASC contracts on Polygon: points vault, NFT, accessories and marketplace; Solidity. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-asc-cat-samurai-contracts) |
-| fcn-radar | FCN underlying monitor: Bloomberg ticker checks, fixing tracking, news and earnings; FastAPI. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-fcn-radar) |
-| roadwork-map | Taiwan roadworks map showing freeway and city works near you; Node.js, Leaflet, open data. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-roadwork-map) |
-| foldermap-export | Tkinter tool that scans a folder recursively and exports a UTF-8 file list. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-foldermap-export) |
-| asc-free-allowlist-contract | Tutorial for the ASC ERC-721 allowlist mint contract; Solidity 0.8.20 + OpenZeppelin v5. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-asc-free-allowlist-contract) |
+| tooldock | Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js. | Private | 2026-12-19 |
+| timesheet-charts | Tkinter tool that turns Excel timesheets into weighted charts and formatted reports. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-timesheet-charts) |
+| tabcanvas | Chrome new-tab live wallpaper with video, GIF, YouTube and a theme designer; MV3. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-tabcanvas) |
+| roadwork-map | Taiwan roadworks map showing freeway and city works near you; Node.js, Leaflet, open data. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-roadwork-map) |
+| seatgate-forms | Google Forms quota manager with seat caps, auto open/close and waitlists; Node.js + SQLite. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-seatgate-forms) |
+| offboard-autoreply | Python tool generating mailbox auto-replies for departing employees from Excel. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-offboard-autoreply) |
+| rfid-syncdesk | Tkinter app for bulk RFID user sync via Excel, IPC config and a PHP backend. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-rfid-syncdesk) |
+| pick5-weekly | Weekly five-stock picks with TradingView widgets, AI analysis and price alerts. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-pick5-weekly) |
+| owolook | Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included | Public | 2026-12-19 · [README](https://chase5ws.com/#readme-owolook) |
+| multi-html-remote-desk | Self-hosted MeshCentral remote desk for many PCs; Mac mini + Cloudflare Tunnel. | Private | 2026-12-19 |
+| leaveslip-maker | Python GUI generating leave forms from Excel templates with auto duration math. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-leaveslip-maker) |
+| gemini-app-ai-link | Control the Gemini Mac app in the background via CLI and MCP; macOS Accessibility API. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-gemini-app-ai-link) |
+| foldermap-export | Tkinter tool that scans a folder recursively and exports a UTF-8 file list. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-foldermap-export) |
+| fcn-radar | FCN underlying monitor: Bloomberg ticker checks, fixing tracking, news and earnings; FastAPI. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-fcn-radar) |
+| excel2discord-poster | Python + Flask tool sending scheduled Discord messages loaded from Excel. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-excel2discord-poster) |
+| discord-mirrorsync | Node.js Discord bot syncing messages, images and edits across channels; discord.js. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-discord-mirrorsync) |
+| chiuchiu-shooter-x86 | Console airplane shooter in x86 assembly (MASM + Irvine32) with ASCII art and three modes. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-chiuchiu-shooter-x86) |
+| buzzscope | Read-only demo of trending headlines with jieba keywords and word clouds; Django. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-buzzscope) |
+| azeroth-mbti | WoW MBTI quiz: 20 Azeroth scenarios pick your race and class, with shareable results. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-azeroth-mbti) |
+| assetsheet-auditor | Python + Tkinter tool for Excel IT asset inventory with dropdowns and auto reports. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-assetsheet-auditor) |
+| asc-cat-samurai-metadata | Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata) |
+| asc-free-allowlist-contract | Tutorial for the ASC ERC-721 allowlist mint contract; Solidity 0.8.20 + OpenZeppelin v5. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-free-allowlist-contract) |
+| asc-cat-samurai-contracts | Four ASC contracts on Polygon: points vault, NFT, accessories and marketplace; Solidity. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-cat-samurai-contracts) |
+| asc-cat-samurai-app | ASC NFT dApp on Polygon for minting, revealing, equipping and trading; vanilla JS. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-cat-samurai-app) |
 
 <!-- works:end -->
