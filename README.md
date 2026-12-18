@@ -24,8 +24,9 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Updated |
 |---|---|---|---|
-| memoryhub-mcp | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on Railway. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
 | asc-cat-samurai-bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot) |
+| memoryhub-mcp | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on Railway. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
+| asc-cat-samurai-metadata | Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata) |
 | azeroth-mbti | WoW MBTI quiz: 20 Azeroth scenarios pick your race and class, with shareable results. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-azeroth-mbti) |
 | discord-mirrorsync | Node.js Discord bot syncing messages, images and edits across channels; discord.js. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-discord-mirrorsync) |
 | tooldock | Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js. | Private | 2026-12-18 |
@@ -40,7 +41,6 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | offboard-autoreply | Python tool generating mailbox auto-replies for departing employees from Excel. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-offboard-autoreply) |
 | buzzscope | Read-only demo of trending headlines with jieba keywords and word clouds; Django. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-buzzscope) |
 | multi-html-remote-desk | Self-hosted MeshCentral remote desk for many PCs; Mac mini + Cloudflare Tunnel. | Private | 2026-12-18 |
-| asc-cat-samurai-metadata | Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata) |
 | assetsheet-auditor | Python + Tkinter tool for Excel IT asset inventory with dropdowns and auto reports. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-assetsheet-auditor) |
 | tabcanvas | Chrome new-tab live wallpaper with video, GIF, YouTube and a theme designer; MV3. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-tabcanvas) |
 | timesheet-charts | Tkinter tool that turns Excel timesheets into weighted charts and formatted reports. | Private | 2026-12-18 · [README](https://chase5ws.com/#readme-timesheet-charts) |
