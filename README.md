@@ -24,8 +24,9 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Updated |
 |---|---|---|---|
-| asc-cat-samurai-bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot) |
 | memoryhub-mcp | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on Railway. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
+| asc-cat-samurai-bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot) |
+| asc-cat-samurai-metadata | Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata) |
 | tooldock | Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js. | Private | 2026-12-19 |
 | timesheet-charts | Tkinter tool that turns Excel timesheets into weighted charts and formatted reports. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-timesheet-charts) |
 | tabcanvas | Chrome new-tab live wallpaper with video, GIF, YouTube and a theme designer; MV3. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-tabcanvas) |
@@ -46,7 +47,6 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | buzzscope | Read-only demo of trending headlines with jieba keywords and word clouds; Django. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-buzzscope) |
 | azeroth-mbti | WoW MBTI quiz: 20 Azeroth scenarios pick your race and class, with shareable results. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-azeroth-mbti) |
 | assetsheet-auditor | Python + Tkinter tool for Excel IT asset inventory with dropdowns and auto reports. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-assetsheet-auditor) |
-| asc-cat-samurai-metadata | Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata) |
 | asc-free-allowlist-contract | Tutorial for the ASC ERC-721 allowlist mint contract; Solidity 0.8.20 + OpenZeppelin v5. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-free-allowlist-contract) |
 | asc-cat-samurai-contracts | Four ASC contracts on Polygon: points vault, NFT, accessories and marketplace; Solidity. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-cat-samurai-contracts) |
 | asc-cat-samurai-app | ASC NFT dApp on Polygon for minting, revealing, equipping and trading; vanilla JS. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-cat-samurai-app) |
