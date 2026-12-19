@@ -26,6 +26,7 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 |---|---|---|---|
 | memoryhub-mcp | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on Railway. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
 | asc-cat-samurai-bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot) |
+| buzzscope | Read-only demo of trending headlines with jieba keywords and word clouds; Django. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-buzzscope) |
 | asc-cat-samurai-metadata | Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata) |
 | tooldock | Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js. | Private | 2026-12-19 |
 | timesheet-charts | Tkinter tool that turns Excel timesheets into weighted charts and formatted reports. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-timesheet-charts) |
@@ -44,7 +45,6 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | excel2discord-poster | Python + Flask tool sending scheduled Discord messages loaded from Excel. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-excel2discord-poster) |
 | discord-mirrorsync | Node.js Discord bot syncing messages, images and edits across channels; discord.js. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-discord-mirrorsync) |
 | chiuchiu-shooter-x86 | Console airplane shooter in x86 assembly (MASM + Irvine32) with ASCII art and three modes. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-chiuchiu-shooter-x86) |
-| buzzscope | Read-only demo of trending headlines with jieba keywords and word clouds; Django. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-buzzscope) |
 | azeroth-mbti | WoW MBTI quiz: 20 Azeroth scenarios pick your race and class, with shareable results. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-azeroth-mbti) |
 | assetsheet-auditor | Python + Tkinter tool for Excel IT asset inventory with dropdowns and auto reports. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-assetsheet-auditor) |
 | asc-free-allowlist-contract | Tutorial for the ASC ERC-721 allowlist mint contract; Solidity 0.8.20 + OpenZeppelin v5. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-free-allowlist-contract) |
