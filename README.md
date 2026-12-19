@@ -24,8 +24,8 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Updated |
 |---|---|---|---|
-| memoryhub-mcp | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on Railway. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
 | asc-cat-samurai-bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot) |
+| memoryhub-mcp | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on cloud host. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
 | asc-cat-samurai-metadata | Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata) |
 | buzzscope | Read-only demo of trending headlines with jieba keywords and word clouds; Django. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-buzzscope) |
 | tooldock | Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js. | Private | 2026-12-19 |
@@ -37,7 +37,7 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | rfid-syncdesk | Tkinter app for bulk RFID user sync via Excel, IPC config and a PHP backend. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-rfid-syncdesk) |
 | pick5-weekly | Weekly five-stock picks with TradingView widgets, AI analysis and price alerts. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-pick5-weekly) |
 | owolook | Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included | Public | 2026-12-19 · [README](https://chase5ws.com/#readme-owolook) |
-| multi-html-remote-desk | Self-hosted MeshCentral remote desk for many PCs; Mac mini + Cloudflare Tunnel. | Private | 2026-12-19 |
+| multi-html-remote-desk | Self-hosted MeshCentral remote desk for many PCs; home server + secure tunnel. | Private | 2026-12-19 |
 | leaveslip-maker | Python GUI generating leave forms from Excel templates with auto duration math. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-leaveslip-maker) |
 | gemini-app-ai-link | Control the Gemini Mac app in the background via CLI and MCP; macOS Accessibility API. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-gemini-app-ai-link) |
 | foldermap-export | Tkinter tool that scans a folder recursively and exports a UTF-8 file list. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-foldermap-export) |
