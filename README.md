@@ -24,15 +24,15 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Updated |
 |---|---|---|---|
-| chiuchiu-shooter-x86 | Console airplane shooter in x86 assembly (MASM + Irvine32) with ASCII art and three modes. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-chiuchiu-shooter-x86) |
+| asc-cat-samurai-bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot) |
 | memoryhub-mcp | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on cloud host. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-memoryhub-mcp) |
+| chiuchiu-shooter-x86 | Console airplane shooter in x86 assembly (MASM + Irvine32) with ASCII art and three modes. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-chiuchiu-shooter-x86) |
 | seatgate-forms | Google Forms quota manager with seat caps, auto open/close and waitlists; Node.js + SQLite. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-seatgate-forms) |
 | pick5-weekly | Weekly five-stock picks with TradingView widgets, AI analysis and price alerts. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-pick5-weekly) |
 | excel2discord-poster | Python + Flask tool sending scheduled Discord messages loaded from Excel. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-excel2discord-poster) |
 | timesheet-charts | Tkinter tool that turns Excel timesheets into weighted charts and formatted reports. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-timesheet-charts) |
 | rfid-syncdesk | Tkinter app for bulk RFID user sync via Excel, IPC config and a PHP backend. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-rfid-syncdesk) |
 | leaveslip-maker | Python GUI generating leave forms from Excel templates with auto duration math. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-leaveslip-maker) |
-| asc-cat-samurai-bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot) |
 | asc-cat-samurai-metadata | Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata) |
 | buzzscope | Read-only demo of trending headlines with jieba keywords and word clouds; Django. | Private | 2026-12-19 · [README](https://chase5ws.com/#readme-buzzscope) |
 | tooldock | Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js. | Private | 2026-12-19 |
