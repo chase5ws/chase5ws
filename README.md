@@ -9,13 +9,6 @@ Currently IT Infrastructure Engineer at Korrnell Hsinchu International Academy; 
 
 Thanks for stopping by.
 
-<a href="https://www.youtube.com/playlist?list=PLefoBv28U_vI"><img align="left" width="47%" src="https://chase5ws.com/metrics/media-music.svg" alt="Suggested tracks from my YouTube playlist"></a>
-<a href="https://anilist.co/user/chase5ws/"><img align="right" width="47%" src="https://chase5ws.com/metrics/media-characters.svg" alt="Favourite characters on AniList"></a>
-<a href="https://anilist.co/user/chase5ws/animelist"><img align="right" width="47%" src="https://chase5ws.com/metrics/media-anime.svg" alt="Favourite anime on AniList"></a>
-<a href="https://anilist.co/user/chase5ws/mangalist"><img align="left" width="47%" src="https://chase5ws.com/metrics/media-manga.svg" alt="Favourite manga on AniList"></a>
-
-<img width="100%" height="1" alt="" src="https://chase5ws.com/metrics/placeholder.svg">
-
 ## Projects
 
 <!-- works:start -->
@@ -52,3 +45,10 @@ All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | <img src="https://chase5ws.com/os/icons/repos/chiuchiu-shooter-x86.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> chiuchiu-shooter-x86 | Console airplane shooter in x86 assembly (MASM + Irvine32) with ASCII art and three modes. | Private | 2020-10-15 · [README](https://chase5ws.com/#readme-chiuchiu-shooter-x86)<br>2026-12-19 11:16 · `1738e5d` · README: clearer overview and features |
 
 <!-- works:end -->
+
+<a href="https://www.youtube.com/playlist?list=PLefoBv28U_vI"><img align="left" width="47%" src="https://chase5ws.com/metrics/media-music.svg" alt="Suggested tracks from my YouTube playlist"></a>
+<a href="https://anilist.co/user/chase5ws/"><img align="right" width="47%" src="https://chase5ws.com/metrics/media-characters.svg" alt="Favourite characters on AniList"></a>
+<a href="https://anilist.co/user/chase5ws/animelist"><img align="right" width="47%" src="https://chase5ws.com/metrics/media-anime.svg" alt="Favourite anime on AniList"></a>
+<a href="https://anilist.co/user/chase5ws/mangalist"><img align="left" width="47%" src="https://chase5ws.com/metrics/media-manga.svg" alt="Favourite manga on AniList"></a>
+
+<img width="100%" height="1" alt="" src="https://chase5ws.com/metrics/placeholder.svg">
