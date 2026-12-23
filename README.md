@@ -1,7 +1,7 @@
 ### Hi, I’m Chase
 
 > Product-minded Software Engineer in Hsinchu, Taiwan (PM background × SWE/DevOps). I define the problem like a PM and ship it like an engineer.
-> Everything I’m working on lives on my desktop at **[chase5ws.com](https://chase5ws.com/)**: open the **Live** folder to try the running sites.
+> Everything I’m working on lives on my desktop at **[chase5ws.com](https://chase5ws.com/)**: open **Projects** and pick **Live** to try the running sites.
 
 <a href="https://chase5ws.com/"><img src="https://chase5ws.com/assets/site-preview.png?v=20261219" width="100%" alt="ChaseOS, my desktop in the browser: click to open chase5ws.com"></a>
 
@@ -9,40 +9,86 @@ Currently IT Infrastructure Engineer at Korrnell Hsinchu International Academy; 
 
 Thanks for stopping by.
 
+## Recent activity
+
+<!-- activity:start -->
+
+- `2026-12-24` **CrewDeck** Updated
+- `2026-12-24` **[BareDesk](https://chase5ws.com/#readme-baredesk)** Link to the BareDesk website
+- `2026-12-23` **[BareDesk](https://chase5ws.com/#readme-baredesk)** Remove website until its domain is ready (+3 more)
+- `2026-12-23` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 24 commits
+- `2026-12-23` **ToolDock** Updated
+- `2026-12-23` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 19 commits
+- `2026-12-22` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 11 commits
+- `2026-12-21` **[FCN Radar](https://chase5ws.com/#readme-fcn-radar)** 6 commits
+- `2026-12-21` **[RoadWork Map](https://chase5ws.com/#readme-roadwork-map)** 4 commits
+- `2026-12-21` **[TabCanvas](https://chase5ws.com/#readme-tabcanvas)** chore: note auto-deploy source in robots.txt
+
+<!-- activity:end -->
+
 ## Projects
 
 <!-- works:start -->
 
-All 26 projects; open any README on [chase5ws.com](https://chase5ws.com).
+All 28 projects; open any README on [chase5ws.com](https://chase5ws.com).
+
+### AI
 
 | Project | What it is | Source | Created · latest commit |
 |---|---|---|---|
-| <img src="https://chase5ws.com/os/icons/repos/memoryhub-mcp.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> memoryhub-mcp | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on cloud host. | Private | 2026-11-10 · [README](https://chase5ws.com/#readme-memoryhub-mcp)<br>2026-12-21 10:34 · `d066a5b`<br>setup-tool: size check without node, never pull unasked, no stdin hang |
-| <img src="https://chase5ws.com/os/icons/repos/buzzscope.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> buzzscope | Read-only demo of trending headlines with jieba keywords and word clouds; Django. | Private | 2026-10-25 · [README](https://chase5ws.com/#readme-buzzscope)<br>2026-12-20 19:41 · `4b5d644`<br>Anti-scraping: block AI crawlers in robots.txt, add noai X-Robots-Tag |
-| <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> asc-cat-samurai-bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2024-05-12 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot)<br>2026-12-20 20:50 · `701bc4d`<br>Ask chase5ws.com to sync on every push to main (needs SITE\_SYNC\_TOKEN) |
-| <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-metadata.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> asc-cat-samurai-metadata | Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow. | Private | 2026-10-25 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata)<br>2026-12-21 09:34 · `b87179f`<br>sync v2: 2026-12-21T01:34Z |
-| <img src="https://chase5ws.com/os/icons/repos/tabcanvas.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> tabcanvas | Chrome new-tab live wallpaper with video, GIF, YouTube and a theme designer; MV3. | Private | 2026-11-10 · [README](https://chase5ws.com/#readme-tabcanvas)<br>2026-12-20 19:45 · `665a72a`<br>feat(web): Cloudflare Turnstile check before Discord sign-in |
-| <img src="https://chase5ws.com/os/icons/repos/tooldock.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> tooldock | Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js. | Private | 2026-12-07 |
-| <img src="https://chase5ws.com/os/icons/repos/pick5-weekly.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> pick5-weekly | Weekly five-stock picks with TradingView widgets, AI analysis and price alerts. | Private | 2026-12-15 · [README](https://chase5ws.com/#readme-pick5-weekly)<br>2026-12-20 19:40 · `348c1d6`<br>Add optional Cloudflare Turnstile human check to login |
-| <img src="https://chase5ws.com/os/icons/repos/seatgate-forms.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> seatgate-forms | Google Forms quota manager with seat caps, auto open/close and waitlists; Node.js + SQLite. | Private | 2026-09-29 · [README](https://chase5ws.com/#readme-seatgate-forms)<br>2026-12-20 17:38 · `847f84f`<br>refactor: split lib/app.js into routes and services |
-| <img src="https://chase5ws.com/os/icons/repos/assetsheet-auditor.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> assetsheet-auditor | Python + Tkinter tool for Excel IT asset inventory with dropdowns and auto reports. | Private | 2025-05-23 · [README](https://chase5ws.com/#readme-assetsheet-auditor)<br>2026-12-20 17:35 · `75a762e`<br>Write each value under the target column with the same header name |
-| <img src="https://chase5ws.com/os/icons/repos/excel2discord-poster.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> excel2discord-poster | Python + Flask tool sending scheduled Discord messages loaded from Excel. | Private | 2025-01-31 · [README](https://chase5ws.com/#readme-excel2discord-poster)<br>2026-12-20 17:34 · `8705fae`<br>Add 介面版py: one window for tokens, channels, typed or Excel messages, order and … |
-| <img src="https://chase5ws.com/os/icons/repos/asc-free-allowlist-contract.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> asc-free-allowlist-contract | Tutorial for the ASC ERC-721 allowlist mint contract; Solidity 0.8.20 + OpenZeppelin v5. | Private | 2024-03-16 · [README](https://chase5ws.com/#readme-asc-free-allowlist-contract)<br>2026-12-20 17:31 · `ee4158c`<br>Fix publicMint(): mint one token for 20 ETH; clearer revert messages; withdraw(… |
-| <img src="https://chase5ws.com/os/icons/repos/azeroth-mbti.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> azeroth-mbti | WoW MBTI quiz: 20 Azeroth scenarios pick your race and class, with shareable results. | Private | 2026-11-05 · [README](https://chase5ws.com/#readme-azeroth-mbti)<br>2026-12-20 15:19 · `10e5318`<br>refactor: one FACTIONS table for faction names, classes and colours |
-| <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-app.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> asc-cat-samurai-app | ASC NFT dApp on Polygon for minting, revealing, equipping and trading; vanilla JS. | Private | 2026-10-20 · [README](https://chase5ws.com/#readme-asc-cat-samurai-app)<br>2026-12-20 15:13 · `b8c4813`<br>Load ethers 6.13.4 from a vendored copy of the npm build instead of the CDN |
-| <img src="https://chase5ws.com/os/icons/repos/gemini-app-ai-link.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> gemini-app-ai-link | Control the Gemini Mac app in the background via CLI and MCP; macOS Accessibility API. | Private | 2026-12-11 · [README](https://chase5ws.com/#readme-gemini-app-ai-link)<br>2026-12-20 15:11 · `abab675`<br>Make CLI actions a {run, needsArg} registry |
-| <img src="https://chase5ws.com/os/icons/repos/rfid-syncdesk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> rfid-syncdesk | Tkinter app for bulk RFID user sync via Excel, IPC config and a PHP backend. | Private | 2026-02-11 · [README](https://chase5ws.com/#readme-rfid-syncdesk)<br>2026-12-20 15:11 · `4a2adba`<br>Use messagebox.showwarning instead of the non-existent messagebox.warning |
-| <img src="https://chase5ws.com/os/icons/repos/offboard-autoreply.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> offboard-autoreply | Python tool generating mailbox auto-replies for departing employees from Excel. | Private | 2025-06-10 · [README](https://chase5ws.com/#readme-offboard-autoreply)<br>2026-12-20 15:11 · `dd8487d`<br>Give each script a main() and drive the menu from a COMMANDS table |
-| <img src="https://chase5ws.com/os/icons/repos/leaveslip-maker.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> leaveslip-maker | Python GUI generating leave forms from Excel templates with auto duration math. | Private | 2026-02-11 · [README](https://chase5ws.com/#readme-leaveslip-maker)<br>2026-12-20 15:10 · `534c420`<br>Extract pure leave\_hours() and format\_leave\_total() into leave\_calc.py |
-| <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-contracts.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> asc-cat-samurai-contracts | Four ASC contracts on Polygon: points vault, NFT, accessories and marketplace; Solidity. | Private | 2022-10-10 · [README](https://chase5ws.com/#readme-asc-cat-samurai-contracts)<br>2026-12-20 15:09 · `efe3c1f`<br>build-deploy-web: one CONTRACTS table for artifacts and verify files |
-| <img src="https://chase5ws.com/os/icons/repos/roadwork-map.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> roadwork-map | Taiwan roadworks map showing freeway and city works near you; Node.js, Leaflet, open data. | Private | 2026-10-30 · [README](https://chase5ws.com/#readme-roadwork-map)<br>2026-12-20 15:09 · `027a8fa`<br>refactor: region colours as CSS tokens; stop tracking .DS\_Store |
-| <img src="https://chase5ws.com/os/icons/repos/timesheet-charts.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> timesheet-charts | Tkinter tool that turns Excel timesheets into weighted charts and formatted reports. | Private | 2026-02-13 · [README](https://chase5ws.com/#readme-timesheet-charts)<br>2026-12-20 15:09 · `75781cb`<br>Close the previous matplotlib figure before drawing a new chart |
-| <img src="https://chase5ws.com/os/icons/repos/discord-mirrorsync.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> discord-mirrorsync | Node.js Discord bot syncing messages, images and edits across channels; discord.js. | Private | 2024-05-05 · [README](https://chase5ws.com/#readme-discord-mirrorsync)<br>2026-12-20 15:09 · `6e5c7e2`<br>Add package.json pinning discord.js v14 with npm start |
-| <img src="https://chase5ws.com/os/icons/repos/fcn-radar.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> fcn-radar | FCN underlying monitor: Bloomberg ticker checks, fixing tracking, news and earnings; FastAPI. | Private | 2026-11-26 · [README](https://chase5ws.com/#readme-fcn-radar)<br>2026-12-20 15:08 · `e5c8f4e`<br>refactor: read environment variables only in app/config.py |
-| <img src="https://chase5ws.com/os/icons/repos/foldermap-export.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> foldermap-export | Tkinter tool that scans a folder recursively and exports a UTF-8 file list. | Private | 2026-02-11 · [README](https://chase5ws.com/#readme-foldermap-export)<br>2026-12-20 15:08 · `41f6c36`<br>Add pytest for generate\_folder\_file\_list |
-| <img src="https://chase5ws.com/os/icons/repos/multi-html-remote-desk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> multi-html-remote-desk | Self-hosted MeshCentral remote desk for many PCs; home server + secure tunnel. | Private | 2026-11-26 |
-| <img src="https://chase5ws.com/os/icons/repos/owolook.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> owolook | Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included | Public | 2026-12-15 · [README](https://chase5ws.com/#readme-owolook)<br>2026-12-20 15:04 · `9f02f40`<br>Move popup colours into :root CSS variables |
-| <img src="https://chase5ws.com/os/icons/repos/chiuchiu-shooter-x86.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> chiuchiu-shooter-x86 | Console airplane shooter in x86 assembly (MASM + Irvine32) with ASCII art and three modes. | Private | 2020-10-15 · [README](https://chase5ws.com/#readme-chiuchiu-shooter-x86)<br>2026-12-19 11:16 · `1738e5d`<br>README: clearer overview and features |
+| <img src="https://chase5ws.com/os/icons/repos/2026_crewdeck.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> CrewDeck<br>**Flagship** | Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work. | Private | 2026-12-23 |
+| <img src="https://chase5ws.com/os/icons/repos/memoryhub-mcp.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> MemoryHub MCP<br>**Flagship** | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on cloud host. | Private | 2026-11-10 · [README](https://chase5ws.com/#readme-memoryhub-mcp)<br>2026-12-23 21:39 · `c65bf88`<br>背景服務的位置改讀 \[redacted\] CrewDeck |
+| <img src="https://chase5ws.com/os/icons/repos/gemini-app-ai-link.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Gemini App AI Link | Control the Gemini Mac app in the background via CLI and MCP; macOS Accessibility API. | Private | 2026-12-11 · [README](https://chase5ws.com/#readme-gemini-app-ai-link)<br>2026-12-20 15:11 · `abab675`<br>Make CLI actions a {run, needsArg} registry |
+
+### Desktop & Utilities
+
+| Project | What it is | Source | Created · latest commit |
+|---|---|---|---|
+| <img src="https://chase5ws.com/os/icons/repos/owolook.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> OwOlook<br>**Flagship** | Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included | Public | 2026-12-15 · [README](https://chase5ws.com/#readme-owolook)<br>2026-12-20 15:04 · `9f02f40`<br>Move popup colours into :root CSS variables |
+| <img src="https://chase5ws.com/os/icons/repos/baredesk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> BareDesk | One-click clean desktop for macOS: hide icons, widgets and the Dock on every display. Menu bar app + scriptable CLI, fully reversible. | Public | 2026-12-23 · [README](https://chase5ws.com/#readme-baredesk)<br>2026-12-24 00:07 · `32bccf0`<br>Link to the BareDesk website |
+| <img src="https://chase5ws.com/os/icons/repos/tooldock.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ToolDock | Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js. | Private | 2026-12-07 |
+| <img src="https://chase5ws.com/os/icons/repos/tabcanvas.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> TabCanvas | Chrome new-tab live wallpaper with video, GIF, YouTube and a theme designer; MV3. | Private | 2026-11-10 · [README](https://chase5ws.com/#readme-tabcanvas)<br>2026-12-21 17:37 · `c70b015`<br>chore: note auto-deploy source in robots.txt |
+| <img src="https://chase5ws.com/os/icons/repos/multi-html-remote-desk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Multi HTML Remote Desk | Self-hosted MeshCentral remote desk for many PCs; home server + secure tunnel. | Private | 2026-11-26 |
+
+### Office Automation
+
+| Project | What it is | Source | Created · latest commit |
+|---|---|---|---|
+| <img src="https://chase5ws.com/os/icons/repos/seatgate-forms.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> SeatGate Forms | Google Forms quota manager with seat caps, auto open/close and waitlists; Node.js + SQLite. | Private | 2026-09-29 · [README](https://chase5ws.com/#readme-seatgate-forms)<br>2026-12-20 17:38 · `847f84f`<br>refactor: split lib/app.js into routes and services |
+| <img src="https://chase5ws.com/os/icons/repos/assetsheet-auditor.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> AssetSheet Auditor | Python + Tkinter tool for Excel IT asset inventory with dropdowns and auto reports. | Private | 2025-05-23 · [README](https://chase5ws.com/#readme-assetsheet-auditor)<br>2026-12-20 17:35 · `75a762e`<br>Write each value under the target column with the same header name |
+| <img src="https://chase5ws.com/os/icons/repos/rfid-syncdesk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> RFID SyncDesk | Tkinter app for bulk RFID user sync via Excel, IPC config and a PHP backend. | Private | 2026-02-11 · [README](https://chase5ws.com/#readme-rfid-syncdesk)<br>2026-12-20 15:11 · `4a2adba`<br>Use messagebox.showwarning instead of the non-existent messagebox.warning |
+| <img src="https://chase5ws.com/os/icons/repos/offboard-autoreply.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Offboard AutoReply | Python tool generating mailbox auto-replies for departing employees from Excel. | Private | 2025-06-10 · [README](https://chase5ws.com/#readme-offboard-autoreply)<br>2026-12-20 15:11 · `dd8487d`<br>Give each script a main() and drive the menu from a COMMANDS table |
+| <img src="https://chase5ws.com/os/icons/repos/leaveslip-maker.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> LeaveSlip Maker | Python GUI generating leave forms from Excel templates with auto duration math. | Private | 2026-02-11 · [README](https://chase5ws.com/#readme-leaveslip-maker)<br>2026-12-20 15:10 · `534c420`<br>Extract pure leave\_hours() and format\_leave\_total() into leave\_calc.py |
+| <img src="https://chase5ws.com/os/icons/repos/timesheet-charts.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> TimeSheet Charts | Tkinter tool that turns Excel timesheets into weighted charts and formatted reports. | Private | 2026-02-13 · [README](https://chase5ws.com/#readme-timesheet-charts)<br>2026-12-20 15:09 · `75781cb`<br>Close the previous matplotlib figure before drawing a new chart |
+| <img src="https://chase5ws.com/os/icons/repos/foldermap-export.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> FolderMap Export | Tkinter tool that scans a folder recursively and exports a UTF-8 file list. | Private | 2026-02-11 · [README](https://chase5ws.com/#readme-foldermap-export)<br>2026-12-20 15:08 · `41f6c36`<br>Add pytest for generate\_folder\_file\_list |
+
+### Data & Finance
+
+| Project | What it is | Source | Created · latest commit |
+|---|---|---|---|
+| <img src="https://chase5ws.com/os/icons/repos/fcn-radar.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> FCN Radar | FCN underlying monitor: Bloomberg ticker checks, fixing tracking, news and earnings; FastAPI. | Private | 2026-11-26 · [README](https://chase5ws.com/#readme-fcn-radar)<br>2026-12-21 19:00 · `ad6d922`<br>Merge FCN 日報整體時限與舊報價時間標示（F1、F7） |
+| <img src="https://chase5ws.com/os/icons/repos/roadwork-map.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> RoadWork Map | Taiwan roadworks map showing freeway and city works near you; Node.js, Leaflet, open data. | Private | 2026-10-30 · [README](https://chase5ws.com/#readme-roadwork-map)<br>2026-12-21 17:50 · `1b4354e`<br>施工地圖來源提示：來源失敗訊息現在顯示來源全名（例如「新北市政府工務局 道路挖掘資訊」），改成顯示縣市簡稱（例如「新北市」），用 js/roa… |
+| <img src="https://chase5ws.com/os/icons/repos/buzzscope.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> BuzzScope | Read-only demo of trending headlines with jieba keywords and word clouds; Django. | Private | 2026-10-25 · [README](https://chase5ws.com/#readme-buzzscope)<br>2026-12-20 19:41 · `4b5d644`<br>Anti-scraping: block AI crawlers in robots.txt, add noai X-Robots-Tag |
+| <img src="https://chase5ws.com/os/icons/repos/pick5-weekly.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Pick5 Weekly | Weekly five-stock picks with TradingView widgets, AI analysis and price alerts. | Private | 2026-12-15 · [README](https://chase5ws.com/#readme-pick5-weekly)<br>2026-12-20 19:40 · `348c1d6`<br>Add optional Cloudflare Turnstile human check to login |
+
+### Web3 · ASC Cat Samurai
+
+| Project | What it is | Source | Created · latest commit |
+|---|---|---|---|
+| <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai Bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2024-05-12 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot)<br>2026-12-23 02:07 · `ef25176`<br>CHANGELOG：體力不足寫等待時間 |
+| <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-metadata.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai Metadata Host | Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow. | Private | 2026-10-25 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata)<br>2026-12-21 09:34 · `b87179f`<br>sync v2: 2026-12-21T01:34Z |
+| <img src="https://chase5ws.com/os/icons/repos/asc-free-allowlist-contract.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Free Allowlist Contract | Tutorial for the ASC ERC-721 allowlist mint contract; Solidity 0.8.20 + OpenZeppelin v5. | Private | 2024-03-16 · [README](https://chase5ws.com/#readme-asc-free-allowlist-contract)<br>2026-12-20 17:31 · `ee4158c`<br>Fix publicMint(): mint one token for 20 ETH; clearer revert messages; withdraw(… |
+| <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-app.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai App | ASC NFT dApp on Polygon for minting, revealing, equipping and trading; vanilla JS. | Private | 2026-10-20 · [README](https://chase5ws.com/#readme-asc-cat-samurai-app)<br>2026-12-20 15:13 · `b8c4813`<br>Load ethers 6.13.4 from a vendored copy of the npm build instead of the CDN |
+| <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-contracts.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai Smart Contracts | Four ASC contracts on Polygon: points vault, NFT, accessories and marketplace; Solidity. | Private | 2022-10-10 · [README](https://chase5ws.com/#readme-asc-cat-samurai-contracts)<br>2026-12-20 15:09 · `efe3c1f`<br>build-deploy-web: one CONTRACTS table for artifacts and verify files |
+
+### Games & Community
+
+| Project | What it is | Source | Created · latest commit |
+|---|---|---|---|
+| <img src="https://chase5ws.com/os/icons/repos/excel2discord-poster.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Excel2Discord Poster | Python + Flask tool sending scheduled Discord messages loaded from Excel. | Private | 2025-01-31 · [README](https://chase5ws.com/#readme-excel2discord-poster)<br>2026-12-20 17:34 · `8705fae`<br>Add 介面版py: one window for tokens, channels, typed or Excel messages, order and … |
+| <img src="https://chase5ws.com/os/icons/repos/azeroth-mbti.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Azeroth MBTI | WoW MBTI quiz: 20 Azeroth scenarios pick your race and class, with shareable results. | Private | 2026-11-05 · [README](https://chase5ws.com/#readme-azeroth-mbti)<br>2026-12-20 15:19 · `10e5318`<br>refactor: one FACTIONS table for faction names, classes and colours |
+| <img src="https://chase5ws.com/os/icons/repos/discord-mirrorsync.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Discord MirrorSync | Node.js Discord bot syncing messages, images and edits across channels; discord.js. | Private | 2024-05-05 · [README](https://chase5ws.com/#readme-discord-mirrorsync)<br>2026-12-20 15:09 · `6e5c7e2`<br>Add package.json pinning discord.js v14 with npm start |
+| <img src="https://chase5ws.com/os/icons/repos/chiuchiu-shooter-x86.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Chiu-Chiu Shooter x86 | Console airplane shooter in x86 assembly (MASM + Irvine32) with ASCII art and three modes. | Private | 2020-10-15 · [README](https://chase5ws.com/#readme-chiuchiu-shooter-x86)<br>2026-12-19 11:16 · `1738e5d`<br>README: clearer overview and features |
 
 <!-- works:end -->
 
