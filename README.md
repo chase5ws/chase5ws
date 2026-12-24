@@ -14,8 +14,8 @@ Thanks for stopping by.
 <!-- activity:start -->
 
 - `2026-12-24` **ToolDock** Updated
-- `2026-12-24` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 9 commits
 - `2026-12-24` **CrewDeck** Updated
+- `2026-12-24` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 9 commits
 - `2026-12-24` **[Gemini App AI Link](https://chase5ws.com/#readme-gemini-app-ai-link)** 2 commits
 - `2026-12-24` **[Chiu-Chiu Shooter x86](https://chase5ws.com/#readme-chiuchiu-shooter-x86)** Point the demo link at the desktop window on chase5ws.com (+1 more)
 - `2026-12-24` **[BareDesk](https://chase5ws.com/#readme-baredesk)** Link to the BareDesk website
@@ -66,8 +66,8 @@ All 28 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Created · latest commit |
 |---|---|---|---|
-| <img src="https://chase5ws.com/os/icons/repos/fcn-radar.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> FCN Radar | FCN underlying monitor: Bloomberg ticker checks, fixing tracking, news and earnings; FastAPI. | Private | 2026-11-26 · [README](https://chase5ws.com/#readme-fcn-radar)<br>2026-12-21 19:00 · `ad6d922`<br>Merge FCN 日報整體時限與舊報價時間標示（F1、F7） |
 | <img src="https://chase5ws.com/os/icons/repos/roadwork-map.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> RoadWork Map | Taiwan roadworks map showing freeway and city works near you; Node.js, Leaflet, open data. | Private | 2026-10-30 · [README](https://chase5ws.com/#readme-roadwork-map)<br>2026-12-21 17:50 · `1b4354e`<br>施工地圖來源提示：來源失敗訊息現在顯示來源全名（例如「新北市政府工務局 道路挖掘資訊」），改成顯示縣市簡稱（例如「新北市」），用 js/roa… |
+| <img src="https://chase5ws.com/os/icons/repos/fcn-radar.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> FCN Radar | FCN underlying monitor: Bloomberg ticker checks, fixing tracking, news and earnings; FastAPI. | Private | 2026-11-26 · [README](https://chase5ws.com/#readme-fcn-radar)<br>2026-12-21 19:00 · `ad6d922`<br>Merge FCN 日報整體時限與舊報價時間標示（F1、F7） |
 | <img src="https://chase5ws.com/os/icons/repos/buzzscope.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> BuzzScope | Read-only demo of trending headlines with jieba keywords and word clouds; Django. | Private | 2026-10-25 · [README](https://chase5ws.com/#readme-buzzscope)<br>2026-12-20 19:41 · `4b5d644`<br>Anti-scraping: block AI crawlers in robots.txt, add noai X-Robots-Tag |
 | <img src="https://chase5ws.com/os/icons/repos/pick5-weekly.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Pick5 Weekly | Weekly five-stock picks with TradingView widgets, AI analysis and price alerts. | Private | 2026-12-15 · [README](https://chase5ws.com/#readme-pick5-weekly)<br>2026-12-20 19:40 · `348c1d6`<br>Add optional Cloudflare Turnstile human check to login |
 
