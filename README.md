@@ -13,15 +13,15 @@ Thanks for stopping by.
 
 <!-- activity:start -->
 
-- `2026-12-24` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 5 commits
 - `2026-12-24` **CrewDeck** Updated
 - `2026-12-24` **ToolDock** Updated
-- `2026-12-24` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 10 commits
+- `2026-12-24` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 6 commits
+- `2026-12-24` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** Public skills page: drop the clone link to the private repo (404 for visitors) (+10 more)
 - `2026-12-24` **[Gemini App AI Link](https://chase5ws.com/#readme-gemini-app-ai-link)** 2 commits
 - `2026-12-24` **[Chiu-Chiu Shooter x86](https://chase5ws.com/#readme-chiuchiu-shooter-x86)** Point the demo link at the desktop window on chase5ws.com (+1 more)
 - `2026-12-24` **[BareDesk](https://chase5ws.com/#readme-baredesk)** Link to the BareDesk website
 - `2026-12-23` **[BareDesk](https://chase5ws.com/#readme-baredesk)** Remove website until its domain is ready (+3 more)
-- `2026-12-23` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 15 commits
+- `2026-12-23` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 14 commits
 - `2026-12-23` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 19 commits
 
 <!-- activity:end -->
@@ -37,7 +37,7 @@ All 28 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | Project | What it is | Source | Created · latest commit |
 |---|---|---|---|
 | <img src="https://chase5ws.com/os/icons/repos/2026_crewdeck.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> CrewDeck<br>**Flagship** | Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work. | Private | 2026-12-23 |
-| <img src="https://chase5ws.com/os/icons/repos/memoryhub-mcp.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> MemoryHub MCP<br>**Flagship** | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on cloud host. | Private | 2026-11-10 · [README](https://chase5ws.com/#readme-memoryhub-mcp)<br>2026-12-24 15:47 · `c7e0a7d`<br>補測試：唯讀讀取壞掉的 qwen-review.json 不會說下次存檔覆蓋（qwen-73） |
+| <img src="https://chase5ws.com/os/icons/repos/memoryhub-mcp.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> MemoryHub MCP<br>**Flagship** | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on cloud host. | Private | 2026-11-10 · [README](https://chase5ws.com/#readme-memoryhub-mcp)<br>2026-12-24 16:19 · `4aea6b7`<br>Public skills page: drop the clone link to the private repo (404 for visitors) |
 | <img src="https://chase5ws.com/os/icons/repos/gemini-app-ai-link.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Gemini App AI Link | Control the Gemini Mac app in the background via CLI and MCP; macOS Accessibility API. | Private | 2026-12-11 · [README](https://chase5ws.com/#readme-gemini-app-ai-link)<br>2026-12-24 10:40 · `31d1ff5`<br>quota 測試改成確認未允許時只讀取視窗清單 |
 
 ### Desktop & Utilities
@@ -75,7 +75,7 @@ All 28 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Created · latest commit |
 |---|---|---|---|
-| <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai Bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2024-05-12 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot)<br>2026-12-24 16:14 · `f9c5f91`<br>後台：頻道設定加警告框與標籤、客製化可新增一組、拿掉技術用語 |
+| <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai Bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2024-05-12 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot)<br>2026-12-24 16:19 · `6780811`<br>後台頻道設定：分頁改名、收進選單／獨立頻道標籤跟著勾選變、已選頻道數、前往套用按鈕 |
 | <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-metadata.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai Metadata Host | Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow. | Private | 2026-10-25 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata)<br>2026-12-21 09:34 · `b87179f`<br>sync v2: 2026-12-21T01:34Z |
 | <img src="https://chase5ws.com/os/icons/repos/asc-free-allowlist-contract.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Free Allowlist Contract | Tutorial for the ASC ERC-721 allowlist mint contract; Solidity 0.8.20 + OpenZeppelin v5. | Private | 2024-03-16 · [README](https://chase5ws.com/#readme-asc-free-allowlist-contract)<br>2026-12-20 17:31 · `ee4158c`<br>Fix publicMint(): mint one token for 20 ETH; clearer revert messages; withdraw(… |
 | <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-app.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai App | ASC NFT dApp on Polygon for minting, revealing, equipping and trading; vanilla JS. | Private | 2026-10-20 · [README](https://chase5ws.com/#readme-asc-cat-samurai-app)<br>2026-12-20 15:13 · `b8c4813`<br>Load ethers 6.13.4 from a vendored copy of the npm build instead of the CDN |
