@@ -15,14 +15,14 @@ Thanks for stopping by.
 
 - `2026-12-24` **CrewDeck** Updated
 - `2026-12-24` **ToolDock** Updated
+- `2026-12-24` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 4 commits
 - `2026-12-24` **[Chiu-Chiu Shooter x86](https://chase5ws.com/#readme-chiuchiu-shooter-x86)** 1 commit
 - `2026-12-24` **[BareDesk](https://chase5ws.com/#readme-baredesk)** Link to the BareDesk website
 - `2026-12-23` **[BareDesk](https://chase5ws.com/#readme-baredesk)** Remove website until its domain is ready (+3 more)
-- `2026-12-23` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 24 commits
+- `2026-12-23` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 20 commits
 - `2026-12-23` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 19 commits
 - `2026-12-22` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 11 commits
 - `2026-12-21` **[FCN Radar](https://chase5ws.com/#readme-fcn-radar)** 6 commits
-- `2026-12-21` **[RoadWork Map](https://chase5ws.com/#readme-roadwork-map)** 4 commits
 
 <!-- activity:end -->
 
@@ -37,7 +37,7 @@ All 28 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | Project | What it is | Source | Created · latest commit |
 |---|---|---|---|
 | <img src="https://chase5ws.com/os/icons/repos/2026_crewdeck.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> CrewDeck<br>**Flagship** | Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work. | Private | 2026-12-23 |
-| <img src="https://chase5ws.com/os/icons/repos/memoryhub-mcp.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> MemoryHub MCP<br>**Flagship** | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on cloud host. | Private | 2026-11-10 · [README](https://chase5ws.com/#readme-memoryhub-mcp)<br>2026-12-23 21:39 · `c65bf88`<br>背景服務的位置改讀 \[redacted\] CrewDeck |
+| <img src="https://chase5ws.com/os/icons/repos/memoryhub-mcp.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> MemoryHub MCP<br>**Flagship** | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on cloud host. | Private | 2026-11-10 · [README](https://chase5ws.com/#readme-memoryhub-mcp)<br>2026-12-24 09:11 · `38ec868`<br>jarvis\_report 與 Qwen 派工工具搬到 CrewDeck，MCP 對擁有者也只留規則、skill 與角色 |
 | <img src="https://chase5ws.com/os/icons/repos/gemini-app-ai-link.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Gemini App AI Link | Control the Gemini Mac app in the background via CLI and MCP; macOS Accessibility API. | Private | 2026-12-11 · [README](https://chase5ws.com/#readme-gemini-app-ai-link)<br>2026-12-20 15:11 · `abab675`<br>Make CLI actions a {run, needsArg} registry |
 
 ### Desktop & Utilities
