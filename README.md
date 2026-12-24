@@ -14,11 +14,11 @@ Thanks for stopping by.
 <!-- activity:start -->
 
 - `2026-12-24` **CrewDeck** Updated
+- `2026-12-24` **ToolDock** Updated
 - `2026-12-24` **[Chiu-Chiu Shooter x86](https://chase5ws.com/#readme-chiuchiu-shooter-x86)** 1 commit
 - `2026-12-24` **[BareDesk](https://chase5ws.com/#readme-baredesk)** Link to the BareDesk website
 - `2026-12-23` **[BareDesk](https://chase5ws.com/#readme-baredesk)** Remove website until its domain is ready (+3 more)
 - `2026-12-23` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 24 commits
-- `2026-12-23` **ToolDock** Updated
 - `2026-12-23` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 19 commits
 - `2026-12-22` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 11 commits
 - `2026-12-21` **[FCN Radar](https://chase5ws.com/#readme-fcn-radar)** 6 commits
@@ -45,8 +45,8 @@ All 28 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | Project | What it is | Source | Created · latest commit |
 |---|---|---|---|
 | <img src="https://chase5ws.com/os/icons/repos/owolook.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> OwOlook<br>**Flagship** | Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included | Public | 2026-12-15 · [README](https://chase5ws.com/#readme-owolook)<br>2026-12-20 15:04 · `9f02f40`<br>Move popup colours into :root CSS variables |
-| <img src="https://chase5ws.com/os/icons/repos/baredesk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> BareDesk | One-click clean desktop for macOS: hide icons, widgets and the Dock on every display. Menu bar app + scriptable CLI, fully reversible. | Public | 2026-12-23 · [README](https://chase5ws.com/#readme-baredesk)<br>2026-12-24 00:07 · `32bccf0`<br>Link to the BareDesk website |
 | <img src="https://chase5ws.com/os/icons/repos/tooldock.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ToolDock | Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js. | Private | 2026-12-07 |
+| <img src="https://chase5ws.com/os/icons/repos/baredesk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> BareDesk | One-click clean desktop for macOS: hide icons, widgets and the Dock on every display. Menu bar app + scriptable CLI, fully reversible. | Public | 2026-12-23 · [README](https://chase5ws.com/#readme-baredesk)<br>2026-12-24 00:07 · `32bccf0`<br>Link to the BareDesk website |
 | <img src="https://chase5ws.com/os/icons/repos/tabcanvas.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> TabCanvas | Chrome new-tab live wallpaper with video, GIF, YouTube and a theme designer; MV3. | Private | 2026-11-10 · [README](https://chase5ws.com/#readme-tabcanvas)<br>2026-12-21 17:37 · `c70b015`<br>chore: note auto-deploy source in robots.txt |
 | <img src="https://chase5ws.com/os/icons/repos/multi-html-remote-desk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Multi HTML Remote Desk | Self-hosted MeshCentral remote desk for many PCs; home server + secure tunnel. | Private | 2026-11-26 |
 
