@@ -14,10 +14,10 @@ Thanks for stopping by.
 <!-- activity:start -->
 
 - `2026-12-24` **CrewDeck** Updated
+- `2026-12-24` **[BareDesk](https://chase5ws.com/#readme-baredesk)** Sweep leftover test preference files after the test run (+4 more)
 - `2026-12-24` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 16 commits
 - `2026-12-24` **[OwOlook](https://chase5ws.com/#readme-owolook)** Run tests in CI, use the current repo name in links
 - `2026-12-24` **[Docker Backup Kit](https://chase5ws.com/#readme-docker-backup-kit)** README: update for 0.2.1 (+9 more)
-- `2026-12-24` **[BareDesk](https://chase5ws.com/#readme-baredesk)** README: logo and full technical rewrite (+3 more)
 - `2026-12-24` **[MacReach](https://chase5ws.com/#readme-macreach)** README: logo and full technical rewrite (+4 more)
 - `2026-12-24` **[Notify Mover](https://chase5ws.com/#readme-notify-mover)** README: logo and full technical rewrite (+2 more)
 - `2026-12-24` **[Gemini App AI Link](https://chase5ws.com/#readme-gemini-app-ai-link)** 4 commits
@@ -45,7 +45,7 @@ All 31 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | Project | What it is | Source | Created · latest commit |
 |---|---|---|---|
 | <img src="https://chase5ws.com/os/icons/repos/owolook.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> OwOlook<br>**Flagship** | Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included | Public | 2026-12-15 · [README](https://chase5ws.com/#readme-owolook)<br>2026-12-24 18:21 · `e2f2580`<br>Run tests in CI, use the current repo name in links |
-| <img src="https://chase5ws.com/os/icons/repos/baredesk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> BareDesk | A clean desktop and a better Dock for every Mac display. Menu bar app and CLI, free and open source. | Public | 2026-12-23 · [README](https://chase5ws.com/#readme-baredesk)<br>2026-12-24 17:46 · `24efafa`<br>README: logo and full technical rewrite |
+| <img src="https://chase5ws.com/os/icons/repos/baredesk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> BareDesk | A clean desktop and a better Dock for every Mac display. Menu bar app and CLI, free and open source. | Public | 2026-12-23 · [README](https://chase5ws.com/#readme-baredesk)<br>2026-12-24 22:27 · `8b38504`<br>Sweep leftover test preference files after the test run |
 | <img src="https://chase5ws.com/os/icons/repos/tabcanvas.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> TabCanvas | Chrome new-tab live wallpaper with video, GIF, YouTube and a theme designer; MV3. | Private | 2026-11-10 · [README](https://chase5ws.com/#readme-tabcanvas)<br>2026-12-21 17:37 · `c70b015`<br>chore: note auto-deploy source in robots.txt |
 | <img src="https://chase5ws.com/os/icons/repos/tooldock.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ToolDock | Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js. | Private | 2026-12-07 |
 | <img src="https://chase5ws.com/os/icons/repos/multi-html-remote-desk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Multi HTML Remote Desk | Self-hosted MeshCentral remote desk for many PCs; home server + secure tunnel. | Private | 2026-11-26 |
