@@ -36,7 +36,7 @@ All 28 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Created · latest commit |
 |---|---|---|---|
-| <img src="https://chase5ws.com/os/icons/repos/2026_crewdeck.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> CrewDeck<br>**Flagship** | Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work. | Private | 2026-12-23 |
+| <img src="https://chase5ws.com/os/icons/repos/crewdeck.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> CrewDeck<br>**Flagship** | Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work. | Private | 2026-12-23 |
 | <img src="https://chase5ws.com/os/icons/repos/memoryhub-mcp.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> MemoryHub MCP<br>**Flagship** | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on cloud host. | Private | 2026-11-10 · [README](https://chase5ws.com/#readme-memoryhub-mcp)<br>2026-12-24 16:19 · `4aea6b7`<br>Public skills page: drop the clone link to the private repo (404 for visitors) |
 | <img src="https://chase5ws.com/os/icons/repos/gemini-app-ai-link.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Gemini App AI Link | Control the Gemini Mac app in the background via CLI and MCP; macOS Accessibility API. | Private | 2026-12-11 · [README](https://chase5ws.com/#readme-gemini-app-ai-link)<br>2026-12-24 10:40 · `31d1ff5`<br>quota 測試改成確認未允許時只讀取視窗清單 |
 
