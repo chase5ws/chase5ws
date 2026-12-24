@@ -13,13 +13,13 @@ Thanks for stopping by.
 
 <!-- activity:start -->
 
-- `2026-12-24` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 9 commits
 - `2026-12-24` **CrewDeck** Updated
+- `2026-12-24` **[Gemini App AI Link](https://chase5ws.com/#readme-gemini-app-ai-link)** 4 commits
+- `2026-12-24` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 9 commits
+- `2026-12-24` **[BareDesk](https://chase5ws.com/#readme-baredesk)** Add promo image (+2 more)
 - `2026-12-24` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 12 commits
 - `2026-12-24` **ToolDock** Updated
-- `2026-12-24` **[Gemini App AI Link](https://chase5ws.com/#readme-gemini-app-ai-link)** 2 commits
 - `2026-12-24` **[Chiu-Chiu Shooter x86](https://chase5ws.com/#readme-chiuchiu-shooter-x86)** Point the demo link at the desktop window on chase5ws.com (+1 more)
-- `2026-12-24` **[BareDesk](https://chase5ws.com/#readme-baredesk)** Link to the BareDesk website
 - `2026-12-23` **[BareDesk](https://chase5ws.com/#readme-baredesk)** Remove website until its domain is ready (+3 more)
 - `2026-12-23` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 13 commits
 - `2026-12-23` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 19 commits
@@ -38,15 +38,15 @@ All 28 projects; open any README on [chase5ws.com](https://chase5ws.com).
 |---|---|---|---|
 | <img src="https://chase5ws.com/os/icons/repos/crewdeck.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> CrewDeck<br>**Flagship** | Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work. | Private | 2026-12-23 |
 | <img src="https://chase5ws.com/os/icons/repos/memoryhub-mcp.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> MemoryHub MCP<br>**Flagship** | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on cloud host. | Private | 2026-11-10 · [README](https://chase5ws.com/#readme-memoryhub-mcp)<br>2026-12-24 16:44 · `a98e037`<br>CrewDeck 的 GitHub repo 改名為 crewdeck |
-| <img src="https://chase5ws.com/os/icons/repos/gemini-app-ai-link.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Gemini App AI Link | Control the Gemini Mac app in the background via CLI and MCP; macOS Accessibility API. | Private | 2026-12-11 · [README](https://chase5ws.com/#readme-gemini-app-ai-link)<br>2026-12-24 10:40 · `31d1ff5`<br>quota 測試改成確認未允許時只讀取視窗清單 |
+| <img src="https://chase5ws.com/os/icons/repos/gemini-app-ai-link.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Gemini App AI Link | Control the Gemini Mac app in the background via CLI and MCP; macOS Accessibility API. | Public | 2026-12-11 · [README](https://chase5ws.com/#readme-gemini-app-ai-link)<br>2026-12-24 17:37 · `f55514f`<br>說明裡的名稱改成 gemini-app |
 
 ### Desktop & Utilities
 
 | Project | What it is | Source | Created · latest commit |
 |---|---|---|---|
 | <img src="https://chase5ws.com/os/icons/repos/owolook.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> OwOlook<br>**Flagship** | Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included | Public | 2026-12-15 · [README](https://chase5ws.com/#readme-owolook)<br>2026-12-20 15:04 · `9f02f40`<br>Move popup colours into :root CSS variables |
+| <img src="https://chase5ws.com/os/icons/repos/baredesk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> BareDesk | A clean desktop and a better Dock for every Mac display. Menu bar app and CLI, free and open source. | Public | 2026-12-23 · [README](https://chase5ws.com/#readme-baredesk)<br>2026-12-24 16:44 · `1fef289`<br>Add promo image |
 | <img src="https://chase5ws.com/os/icons/repos/tooldock.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ToolDock | Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js. | Private | 2026-12-07 |
-| <img src="https://chase5ws.com/os/icons/repos/baredesk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> BareDesk | One-click clean desktop for macOS: hide icons, widgets and the Dock on every display. Menu bar app + scriptable CLI, fully reversible. | Public | 2026-12-23 · [README](https://chase5ws.com/#readme-baredesk)<br>2026-12-24 00:07 · `32bccf0`<br>Link to the BareDesk website |
 | <img src="https://chase5ws.com/os/icons/repos/tabcanvas.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> TabCanvas | Chrome new-tab live wallpaper with video, GIF, YouTube and a theme designer; MV3. | Private | 2026-11-10 · [README](https://chase5ws.com/#readme-tabcanvas)<br>2026-12-21 17:37 · `c70b015`<br>chore: note auto-deploy source in robots.txt |
 | <img src="https://chase5ws.com/os/icons/repos/multi-html-remote-desk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Multi HTML Remote Desk | Self-hosted MeshCentral remote desk for many PCs; home server + secure tunnel. | Private | 2026-11-26 |
 
