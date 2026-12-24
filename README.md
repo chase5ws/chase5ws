@@ -13,7 +13,8 @@ Thanks for stopping by.
 
 <!-- activity:start -->
 
-- `2026-12-24` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 11 commits
+- `2026-12-24` **[OwOlook](https://chase5ws.com/#readme-owolook)** Run tests in CI, use the current repo name in links
+- `2026-12-24` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 12 commits
 - `2026-12-24` **CrewDeck** Updated
 - `2026-12-24` **[Docker Backup Kit](https://chase5ws.com/#readme-docker-backup-kit)** README: update for 0.2.1 (+9 more)
 - `2026-12-24` **[BareDesk](https://chase5ws.com/#readme-baredesk)** README: logo and full technical rewrite (+3 more)
@@ -22,7 +23,6 @@ Thanks for stopping by.
 - `2026-12-24` **[Gemini App AI Link](https://chase5ws.com/#readme-gemini-app-ai-link)** 4 commits
 - `2026-12-24` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 12 commits
 - `2026-12-24` **ToolDock** Updated
-- `2026-12-24` **[Chiu-Chiu Shooter x86](https://chase5ws.com/#readme-chiuchiu-shooter-x86)** Point the demo link at the desktop window on chase5ws.com (+1 more)
 
 <!-- activity:end -->
 
@@ -44,7 +44,7 @@ All 31 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Created · latest commit |
 |---|---|---|---|
-| <img src="https://chase5ws.com/os/icons/repos/owolook.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> OwOlook<br>**Flagship** | Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included | Public | 2026-12-15 · [README](https://chase5ws.com/#readme-owolook)<br>2026-12-20 15:04 · `9f02f40`<br>Move popup colours into :root CSS variables |
+| <img src="https://chase5ws.com/os/icons/repos/owolook.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> OwOlook<br>**Flagship** | Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included | Public | 2026-12-15 · [README](https://chase5ws.com/#readme-owolook)<br>2026-12-24 18:21 · `e2f2580`<br>Run tests in CI, use the current repo name in links |
 | <img src="https://chase5ws.com/os/icons/repos/baredesk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> BareDesk | A clean desktop and a better Dock for every Mac display. Menu bar app and CLI, free and open source. | Public | 2026-12-23 · [README](https://chase5ws.com/#readme-baredesk)<br>2026-12-24 17:46 · `24efafa`<br>README: logo and full technical rewrite |
 | <img src="https://chase5ws.com/os/icons/repos/tabcanvas.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> TabCanvas | Chrome new-tab live wallpaper with video, GIF, YouTube and a theme designer; MV3. | Private | 2026-11-10 · [README](https://chase5ws.com/#readme-tabcanvas)<br>2026-12-21 17:37 · `c70b015`<br>chore: note auto-deploy source in robots.txt |
 | <img src="https://chase5ws.com/os/icons/repos/tooldock.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ToolDock | Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js. | Private | 2026-12-07 |
@@ -79,7 +79,7 @@ All 31 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | Project | What it is | Source | Created · latest commit |
 |---|---|---|---|
 | <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-app.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai App | ASC NFT dApp on Polygon for minting, revealing, equipping and trading; vanilla JS. | Private | 2026-10-20 · [README](https://chase5ws.com/#readme-asc-cat-samurai-app)<br>2026-12-20 15:13 · `b8c4813`<br>Load ethers 6.13.4 from a vendored copy of the npm build instead of the CDN |
-| <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai Bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2024-05-12 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot)<br>2026-12-24 17:58 · `b7e1465`<br>歷練：選區域時列出可討伐的敵人；事件結果文字的 {user} 正確替換（Muse 實玩回報） |
+| <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai Bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2024-05-12 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot)<br>2026-12-24 18:15 · `fbdb538`<br>靈獸專屬圖：補齊缺圖物種（Gemini 生成） |
 | <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-contracts.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai Smart Contracts | Four ASC contracts on Polygon: points vault, NFT, accessories and marketplace; Solidity. | Private | 2022-10-10 · [README](https://chase5ws.com/#readme-asc-cat-samurai-contracts)<br>2026-12-20 15:09 · `efe3c1f`<br>build-deploy-web: one CONTRACTS table for artifacts and verify files |
 | <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-metadata.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai Metadata Host | Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow. | Private | 2026-10-25 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata)<br>2026-12-21 09:34 · `b87179f`<br>sync v2: 2026-12-21T01:34Z |
 | <img src="https://chase5ws.com/os/icons/repos/asc-free-allowlist-contract.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Free Allowlist Contract | Tutorial for the ASC ERC-721 allowlist mint contract; Solidity 0.8.20 + OpenZeppelin v5. | Private | 2024-03-16 · [README](https://chase5ws.com/#readme-asc-free-allowlist-contract)<br>2026-12-20 17:31 · `ee4158c`<br>Fix publicMint(): mint one token for 20 ETH; clearer revert messages; withdraw(… |
