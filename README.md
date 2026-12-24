@@ -13,10 +13,10 @@ Thanks for stopping by.
 
 <!-- activity:start -->
 
-- `2026-12-24` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 7 commits
 - `2026-12-24` **CrewDeck** Updated
+- `2026-12-24` **[Chiu-Chiu Shooter x86](https://chase5ws.com/#readme-chiuchiu-shooter-x86)** Point the demo link at the desktop window on chase5ws.com (+1 more)
+- `2026-12-24` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 7 commits
 - `2026-12-24` **ToolDock** Updated
-- `2026-12-24` **[Chiu-Chiu Shooter x86](https://chase5ws.com/#readme-chiuchiu-shooter-x86)** 1 commit
 - `2026-12-24` **[BareDesk](https://chase5ws.com/#readme-baredesk)** Link to the BareDesk website
 - `2026-12-23` **[BareDesk](https://chase5ws.com/#readme-baredesk)** Remove website until its domain is ready (+3 more)
 - `2026-12-23` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 18 commits
@@ -85,7 +85,7 @@ All 28 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 | Project | What it is | Source | Created · latest commit |
 |---|---|---|---|
-| <img src="https://chase5ws.com/os/icons/repos/chiuchiu-shooter-x86.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Chiu-Chiu Shooter x86 | Console airplane shooter in x86 assembly (MASM + Irvine32) with ASCII art and three modes. | Private | 2020-10-15 · [README](https://chase5ws.com/#readme-chiuchiu-shooter-x86)<br>2026-12-24 01:53 · `94b655e`<br>showcase：加上網頁可玩版連結 |
+| <img src="https://chase5ws.com/os/icons/repos/chiuchiu-shooter-x86.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Chiu-Chiu Shooter x86 | Console airplane shooter in x86 assembly (MASM + Irvine32) with ASCII art and three modes. | Private | 2020-10-15 · [README](https://chase5ws.com/#readme-chiuchiu-shooter-x86)<br>2026-12-24 10:27 · `0154711`<br>Point the demo link at the desktop window on chase5ws.com |
 | <img src="https://chase5ws.com/os/icons/repos/excel2discord-poster.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Excel2Discord Poster | Python + Flask tool sending scheduled Discord messages loaded from Excel. | Private | 2025-01-31 · [README](https://chase5ws.com/#readme-excel2discord-poster)<br>2026-12-20 17:34 · `8705fae`<br>Add 介面版py: one window for tokens, channels, typed or Excel messages, order and … |
 | <img src="https://chase5ws.com/os/icons/repos/azeroth-mbti.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Azeroth MBTI | WoW MBTI quiz: 20 Azeroth scenarios pick your race and class, with shareable results. | Private | 2026-11-05 · [README](https://chase5ws.com/#readme-azeroth-mbti)<br>2026-12-20 15:19 · `10e5318`<br>refactor: one FACTIONS table for faction names, classes and colours |
 | <img src="https://chase5ws.com/os/icons/repos/discord-mirrorsync.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Discord MirrorSync | Node.js Discord bot syncing messages, images and edits across channels; discord.js. | Private | 2024-05-05 · [README](https://chase5ws.com/#readme-discord-mirrorsync)<br>2026-12-20 15:09 · `6e5c7e2`<br>Add package.json pinning discord.js v14 with npm start |
