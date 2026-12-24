@@ -13,16 +13,16 @@ Thanks for stopping by.
 
 <!-- activity:start -->
 
-- `2026-12-24` **[BareDesk](https://chase5ws.com/#readme-baredesk)** README: logo and full technical rewrite (+3 more)
-- `2026-12-24` **[Notify Mover](https://chase5ws.com/#readme-notify-mover)** README: logo and full technical rewrite (+2 more)
+- `2026-12-24` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 11 commits
 - `2026-12-24` **CrewDeck** Updated
+- `2026-12-24` **[Docker Backup Kit](https://chase5ws.com/#readme-docker-backup-kit)** README: update for 0.2.1 (+9 more)
+- `2026-12-24` **[BareDesk](https://chase5ws.com/#readme-baredesk)** README: logo and full technical rewrite (+3 more)
+- `2026-12-24` **[MacReach](https://chase5ws.com/#readme-macreach)** README: logo and full technical rewrite (+4 more)
+- `2026-12-24` **[Notify Mover](https://chase5ws.com/#readme-notify-mover)** README: logo and full technical rewrite (+2 more)
 - `2026-12-24` **[Gemini App AI Link](https://chase5ws.com/#readme-gemini-app-ai-link)** 4 commits
-- `2026-12-24` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 9 commits
 - `2026-12-24` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 12 commits
 - `2026-12-24` **ToolDock** Updated
 - `2026-12-24` **[Chiu-Chiu Shooter x86](https://chase5ws.com/#readme-chiuchiu-shooter-x86)** Point the demo link at the desktop window on chase5ws.com (+1 more)
-- `2026-12-23` **[BareDesk](https://chase5ws.com/#readme-baredesk)** Remove website until its domain is ready (+3 more)
-- `2026-12-23` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 13 commits
 
 <!-- activity:end -->
 
@@ -30,7 +30,7 @@ Thanks for stopping by.
 
 <!-- works:start -->
 
-All 29 projects; open any README on [chase5ws.com](https://chase5ws.com).
+All 31 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 ### AI
 
@@ -50,6 +50,8 @@ All 29 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | <img src="https://chase5ws.com/os/icons/repos/tooldock.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ToolDock | Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js. | Private | 2026-12-07 |
 | <img src="https://chase5ws.com/os/icons/repos/multi-html-remote-desk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Multi HTML Remote Desk | Self-hosted MeshCentral remote desk for many PCs; home server + secure tunnel. | Private | 2026-11-26 |
 | <img src="https://chase5ws.com/os/icons/repos/notify-mover.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Notify Mover | Show macOS notifications on the display you choose, without changing your main display | Public | 2026-12-24 · [README](https://chase5ws.com/#readme-notify-mover)<br>2026-12-24 17:42 · `7e202a4`<br>README: logo and full technical rewrite |
+| <img src="https://chase5ws.com/os/icons/repos/macreach.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> MacReach | macreach: check whether your Tailscale + RustDesk connection to a Mac is direct or relayed, and measure it | Public | 2026-12-24 · [README](https://chase5ws.com/#readme-macreach)<br>2026-12-24 17:43 · `5becf6a`<br>README: logo and full technical rewrite |
+| <img src="https://chase5ws.com/os/icons/repos/docker-backup-kit.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Docker Backup Kit | Encrypted backup and one-command restore for Docker Compose services | Public | 2026-12-24 · [README](https://chase5ws.com/#readme-docker-backup-kit)<br>2026-12-24 17:48 · `5dc1947`<br>README: update for 0.2.1 |
 
 ### Office Automation
 
@@ -77,7 +79,7 @@ All 29 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | Project | What it is | Source | Created · latest commit |
 |---|---|---|---|
 | <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-app.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai App | ASC NFT dApp on Polygon for minting, revealing, equipping and trading; vanilla JS. | Private | 2026-10-20 · [README](https://chase5ws.com/#readme-asc-cat-samurai-app)<br>2026-12-20 15:13 · `b8c4813`<br>Load ethers 6.13.4 from a vendored copy of the npm build instead of the CDN |
-| <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai Bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2024-05-12 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot)<br>2026-12-24 16:49 · `85852fc`<br>部署頁刪除清單包含併入與已停用的頻道 |
+| <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai Bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2024-05-12 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot)<br>2026-12-24 17:58 · `b7e1465`<br>歷練：選區域時列出可討伐的敵人；事件結果文字的 {user} 正確替換（Muse 實玩回報） |
 | <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-contracts.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai Smart Contracts | Four ASC contracts on Polygon: points vault, NFT, accessories and marketplace; Solidity. | Private | 2022-10-10 · [README](https://chase5ws.com/#readme-asc-cat-samurai-contracts)<br>2026-12-20 15:09 · `efe3c1f`<br>build-deploy-web: one CONTRACTS table for artifacts and verify files |
 | <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-metadata.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai Metadata Host | Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow. | Private | 2026-10-25 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata)<br>2026-12-21 09:34 · `b87179f`<br>sync v2: 2026-12-21T01:34Z |
 | <img src="https://chase5ws.com/os/icons/repos/asc-free-allowlist-contract.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Free Allowlist Contract | Tutorial for the ASC ERC-721 allowlist mint contract; Solidity 0.8.20 + OpenZeppelin v5. | Private | 2024-03-16 · [README](https://chase5ws.com/#readme-asc-free-allowlist-contract)<br>2026-12-20 17:31 · `ee4158c`<br>Fix publicMint(): mint one token for 20 ETH; clearer revert messages; withdraw(… |
