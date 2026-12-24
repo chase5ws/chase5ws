@@ -13,8 +13,8 @@ Thanks for stopping by.
 
 <!-- activity:start -->
 
-- `2026-12-24` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 16 commits
 - `2026-12-24` **CrewDeck** Updated
+- `2026-12-24` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 16 commits
 - `2026-12-24` **[OwOlook](https://chase5ws.com/#readme-owolook)** Run tests in CI, use the current repo name in links
 - `2026-12-24` **[Docker Backup Kit](https://chase5ws.com/#readme-docker-backup-kit)** README: update for 0.2.1 (+9 more)
 - `2026-12-24` **[BareDesk](https://chase5ws.com/#readme-baredesk)** README: logo and full technical rewrite (+3 more)
