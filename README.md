@@ -14,6 +14,7 @@ Thanks for stopping by.
 <!-- activity:start -->
 
 - `2026-12-24` **CrewDeck** Updated
+- `2026-12-24` **[Gemini App AI Link](https://chase5ws.com/#readme-gemini-app-ai-link)** 2 commits
 - `2026-12-24` **[Chiu-Chiu Shooter x86](https://chase5ws.com/#readme-chiuchiu-shooter-x86)** Point the demo link at the desktop window on chase5ws.com (+1 more)
 - `2026-12-24` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 7 commits
 - `2026-12-24` **ToolDock** Updated
@@ -22,7 +23,6 @@ Thanks for stopping by.
 - `2026-12-23` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 18 commits
 - `2026-12-23` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 19 commits
 - `2026-12-22` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 11 commits
-- `2026-12-21` **[FCN Radar](https://chase5ws.com/#readme-fcn-radar)** 6 commits
 
 <!-- activity:end -->
 
@@ -38,7 +38,7 @@ All 28 projects; open any README on [chase5ws.com](https://chase5ws.com).
 |---|---|---|---|
 | <img src="https://chase5ws.com/os/icons/repos/2026_crewdeck.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> CrewDeck<br>**Flagship** | Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work. | Private | 2026-12-23 |
 | <img src="https://chase5ws.com/os/icons/repos/memoryhub-mcp.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> MemoryHub MCP<br>**Flagship** | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on cloud host. | Private | 2026-11-10 · [README](https://chase5ws.com/#readme-memoryhub-mcp)<br>2026-12-24 10:20 · `06fef2e`<br>修主線測試 test/qwen-sandbox-escape.test.js:286（mach: keychain and pasteboar… |
-| <img src="https://chase5ws.com/os/icons/repos/gemini-app-ai-link.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Gemini App AI Link | Control the Gemini Mac app in the background via CLI and MCP; macOS Accessibility API. | Private | 2026-12-11 · [README](https://chase5ws.com/#readme-gemini-app-ai-link)<br>2026-12-20 15:11 · `abab675`<br>Make CLI actions a {run, needsArg} registry |
+| <img src="https://chase5ws.com/os/icons/repos/gemini-app-ai-link.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Gemini App AI Link | Control the Gemini Mac app in the background via CLI and MCP; macOS Accessibility API. | Private | 2026-12-11 · [README](https://chase5ws.com/#readme-gemini-app-ai-link)<br>2026-12-24 10:40 · `31d1ff5`<br>quota 測試改成確認未允許時只讀取視窗清單 |
 
 ### Desktop & Utilities
 
