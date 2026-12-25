@@ -13,16 +13,16 @@ Thanks for stopping by.
 
 <!-- activity:start -->
 
+- `2026-12-25` **[Stilldesk](https://chase5ws.com/#readme-stilldesk)** Drop the link to the retired notify-mover repository (+1 more)
+- `2026-12-25` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 9 commits
 - `2026-12-25` **CrewDeck** Updated
-- `2026-12-25` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 8 commits
 - `2026-12-25` **[OwOlook](https://chase5ws.com/#readme-owolook)** README: list the CI test workflow, drop the outdated no-CI note
 - `2026-12-25` **[ASC Cat Samurai App](https://chase5ws.com/#readme-asc-cat-samurai-app)** 1 commit
 - `2026-12-25` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 1 commit
-- `2026-12-25` **[Notify Mover](https://chase5ws.com/#readme-notify-mover)** Point to Stilldesk, where this now lives
-- `2026-12-25` **[Stilldesk](https://chase5ws.com/#readme-stilldesk)** Rename to Stilldesk, merge notify-mover, add a standalone Dock build
 - `2026-12-24` **[Stilldesk](https://chase5ws.com/#readme-stilldesk)** Sweep leftover test preference files after the test run (+4 more)
 - `2026-12-24` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 16 commits
 - `2026-12-24` **[OwOlook](https://chase5ws.com/#readme-owolook)** Run tests in CI, use the current repo name in links
+- `2026-12-24` **[Docker Backup Kit](https://chase5ws.com/#readme-docker-backup-kit)** README: update for 0.2.1 (+9 more)
 
 <!-- activity:end -->
 
@@ -30,14 +30,14 @@ Thanks for stopping by.
 
 <!-- works:start -->
 
-All 31 projects; open any README on [chase5ws.com](https://chase5ws.com).
+All 30 projects; open any README on [chase5ws.com](https://chase5ws.com).
 
 ### AI
 
 | Project | What it is | Source | Created · latest commit |
 |---|---|---|---|
 | <img src="https://chase5ws.com/os/icons/repos/crewdeck.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> CrewDeck<br>**Flagship** | Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work. | Private | 2026-12-23 |
-| <img src="https://chase5ws.com/os/icons/repos/memoryhub-mcp.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> MemoryHub MCP<br>**Flagship** | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on cloud host. | Private | 2026-11-10 · [README](https://chase5ws.com/#readme-memoryhub-mcp)<br>2026-12-25 13:55 · `597bcdf`<br>配合每 3 小時回報：額度過期門檻 4 小時，自動派工安裝改每小時 |
+| <img src="https://chase5ws.com/os/icons/repos/memoryhub-mcp.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> MemoryHub MCP<br>**Flagship** | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on cloud host. | Private | 2026-11-10 · [README](https://chase5ws.com/#readme-memoryhub-mcp)<br>2026-12-25 14:45 · `16d40ad`<br>大事統一由老周負責，大功能可拆小派段譽 |
 | <img src="https://chase5ws.com/os/icons/repos/gemini-app-ai-link.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Gemini App AI Link | Control the Gemini Mac app in the background via CLI and MCP; macOS Accessibility API. | Public | 2026-12-11 · [README](https://chase5ws.com/#readme-gemini-app-ai-link)<br>2026-12-24 17:37 · `f55514f`<br>說明裡的名稱改成 gemini-app |
 
 ### Desktop & Utilities
@@ -45,11 +45,10 @@ All 31 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | Project | What it is | Source | Created · latest commit |
 |---|---|---|---|
 | <img src="https://chase5ws.com/os/icons/repos/owolook.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> OwOlook<br>**Flagship** | Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included | Public | 2026-12-15 · [README](https://chase5ws.com/#readme-owolook)<br>2026-12-25 13:55 · `9d4f6fc`<br>README: list the CI test workflow, drop the outdated no-CI note |
-| <img src="https://chase5ws.com/os/icons/repos/stilldesk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Stilldesk | A clean desktop and a better Dock for every Mac display. Menu bar app and CLI, free and open source. | Public | 2026-12-23 · [README](https://chase5ws.com/#readme-stilldesk)<br>2026-12-25 13:38 · `f2f445a`<br>Rename to Stilldesk, merge notify-mover, add a standalone Dock build |
+| <img src="https://chase5ws.com/os/icons/repos/stilldesk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Stilldesk | A clean desktop and a better Dock for every Mac display. Menu bar app and CLI, free and open source. | Public | 2026-12-23 · [README](https://chase5ws.com/#readme-stilldesk)<br>2026-12-25 14:45 · `d62713c`<br>Drop the link to the retired notify-mover repository |
 | <img src="https://chase5ws.com/os/icons/repos/tabcanvas.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> TabCanvas | Chrome new-tab live wallpaper with video, GIF, YouTube and a theme designer; MV3. | Private | 2026-11-10 · [README](https://chase5ws.com/#readme-tabcanvas)<br>2026-12-21 17:37 · `c70b015`<br>chore: note auto-deploy source in robots.txt |
 | <img src="https://chase5ws.com/os/icons/repos/tooldock.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ToolDock | Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js. | Private | 2026-12-07 |
 | <img src="https://chase5ws.com/os/icons/repos/multi-html-remote-desk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Multi HTML Remote Desk | Self-hosted MeshCentral remote desk for many PCs; home server + secure tunnel. | Private | 2026-11-26 |
-| <img src="https://chase5ws.com/os/icons/repos/notify-mover.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Notify Mover | Show macOS notifications on the display you choose, without changing your main display | Public | 2026-12-24 · [README](https://chase5ws.com/#readme-notify-mover)<br>2026-12-25 13:41 · `341000d`<br>Point to Stilldesk, where this now lives |
 | <img src="https://chase5ws.com/os/icons/repos/macreach.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> MacReach | macreach: check whether your Tailscale + RustDesk connection to a Mac is direct or relayed, and measure it | Public | 2026-12-24 · [README](https://chase5ws.com/#readme-macreach)<br>2026-12-24 17:43 · `5becf6a`<br>README: logo and full technical rewrite |
 | <img src="https://chase5ws.com/os/icons/repos/docker-backup-kit.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Docker Backup Kit | Encrypted backup and one-command restore for Docker Compose services | Public | 2026-12-24 · [README](https://chase5ws.com/#readme-docker-backup-kit)<br>2026-12-24 17:48 · `5dc1947`<br>README: update for 0.2.1 |
 
