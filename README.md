@@ -13,9 +13,9 @@ Thanks for stopping by.
 
 <!-- activity:start -->
 
+- `2026-12-25` **CrewDeck** Updated
 - `2026-12-25` **[Stilldesk](https://chase5ws.com/#readme-stilldesk)** Drop the link to the retired notify-mover repository (+1 more)
 - `2026-12-25` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 9 commits
-- `2026-12-25` **CrewDeck** Updated
 - `2026-12-25` **[OwOlook](https://chase5ws.com/#readme-owolook)** README: list the CI test workflow, drop the outdated no-CI note
 - `2026-12-25` **[ASC Cat Samurai App](https://chase5ws.com/#readme-asc-cat-samurai-app)** 1 commit
 - `2026-12-25` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 1 commit
