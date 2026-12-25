@@ -17,6 +17,8 @@ Thanks for stopping by.
 
 <table>
 <tr><th>Project</th><th>What it is · Latest commit</th><th>Created · Updated</th></tr>
+<tr><td><img src="https://chase5ws.com/os/icons/repos/crewdeck.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <b>CrewDeck</b></td><td>Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work.</td><td>2026-12-23</td></tr>
+<tr><td colspan="2">↳ —</td><td>2026-12-26</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-bot">ASC Cat Samurai Bot</a></td><td>Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js.</td><td>2024-05-12</td></tr>
 <tr><td colspan="2">↳ <code>Merge branch 'claude/lucid-davinci-iac6xh'：後台信箱移除、操作不跳頁、導覽統一</code></td><td>2026-12-26</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-metadata.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-metadata">ASC Cat Samurai Metadata Host</a></td><td>Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow.</td><td>2026-10-25</td></tr>
@@ -27,8 +29,6 @@ Thanks for stopping by.
 <tr><td colspan="2">↳ <code>README version: run once a day instead of on every push (save Actions minutes)</code></td><td>2026-12-26</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/tabcanvas.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-tabcanvas">TabCanvas</a></td><td>Chrome new-tab live wallpaper with video, GIF, YouTube and a theme designer; MV3.</td><td>2026-11-10</td></tr>
 <tr><td colspan="2">↳ <code>README version: run once a day instead of on every push (save Actions minutes)</code></td><td>2026-12-26</td></tr>
-<tr><td><img src="https://chase5ws.com/os/icons/repos/crewdeck.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <b>CrewDeck</b></td><td>Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work.</td><td>2026-12-23</td></tr>
-<tr><td colspan="2">↳ —</td><td>2026-12-26</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/tooldock.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ToolDock</td><td>Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js.</td><td>2026-12-07</td></tr>
 <tr><td colspan="2">↳ —</td><td>2026-12-26</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-app.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-app">ASC Cat Samurai App</a></td><td>ASC NFT dApp on Polygon for minting, revealing, equipping and trading; vanilla JS.</td><td>2026-10-20</td></tr>
