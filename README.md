@@ -15,7 +15,7 @@ Thanks for stopping by.
 
 30 projects in 6 groups. Names open the README on [chase5ws.com](https://chase5ws.com/); **bold** marks a flagship.
 
-Recently updated: [ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot) · CrewDeck · [Stilldesk](https://chase5ws.com/#readme-stilldesk) · [MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp) · [OwOlook](https://chase5ws.com/#readme-owolook) · [ASC Cat Samurai App](https://chase5ws.com/#readme-asc-cat-samurai-app)
+Recently updated: CrewDeck · [ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot) · [Stilldesk](https://chase5ws.com/#readme-stilldesk) · [MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp) · [OwOlook](https://chase5ws.com/#readme-owolook) · [ASC Cat Samurai App](https://chase5ws.com/#readme-asc-cat-samurai-app)
 
 ### AI
 
