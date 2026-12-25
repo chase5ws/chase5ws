@@ -21,7 +21,7 @@ Recently updated: CrewDeck · Multi HTML Remote Desk · [OwOlook](https://chase5
 
 | Project | What it is | Updated |
 |---|---|---|
-| <img src="https://chase5ws.com/os/icons/repos/crewdeck.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> **CrewDeck** | Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work. | 2026-12-25 |
+| <img src="https://chase5ws.com/os/icons/repos/crewdeck.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> **CrewDeck** | Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work. | 2026-12-26 |
 | <img src="https://chase5ws.com/os/icons/repos/memoryhub-mcp.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** | MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on cloud host. | 2026-12-25 |
 | <img src="https://chase5ws.com/os/icons/repos/gemini-app-ai-link.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> [Gemini App AI Link](https://chase5ws.com/#readme-gemini-app-ai-link) | Control the Gemini Mac app in the background via CLI and MCP; macOS Accessibility API. Open source. | 2026-12-25 |
 
