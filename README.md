@@ -15,7 +15,7 @@ Thanks for stopping by.
 
 30 projects in 6 groups. Names open the README on [chase5ws.com](https://chase5ws.com/); **bold** marks a flagship.
 
-Recently updated: CrewDeck · ToolDock · Multi HTML Remote Desk · [ASC Free Allowlist Contract](https://chase5ws.com/#readme-asc-free-allowlist-contract) · [ASC Cat Samurai Metadata Host](https://chase5ws.com/#readme-asc-cat-samurai-metadata) · [ASC Cat Samurai Smart Contracts](https://chase5ws.com/#readme-asc-cat-samurai-contracts)
+Recently updated: CrewDeck · Multi HTML Remote Desk · [OwOlook](https://chase5ws.com/#readme-owolook) · ToolDock · [TimeSheet Charts](https://chase5ws.com/#readme-timesheet-charts) · [TabCanvas](https://chase5ws.com/#readme-tabcanvas)
 
 ### AI
 
