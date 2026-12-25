@@ -13,12 +13,12 @@ Thanks for stopping by.
 
 <!-- activity:start -->
 
+- `2026-12-25` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 7 commits
 - `2026-12-25` **CrewDeck** Updated
 - `2026-12-25` **[Stilldesk](https://chase5ws.com/#readme-stilldesk)** Drop the link to the retired notify-mover repository (+1 more)
 - `2026-12-25` **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)** 9 commits
 - `2026-12-25` **[OwOlook](https://chase5ws.com/#readme-owolook)** README: list the CI test workflow, drop the outdated no-CI note
 - `2026-12-25` **[ASC Cat Samurai App](https://chase5ws.com/#readme-asc-cat-samurai-app)** 1 commit
-- `2026-12-25` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 1 commit
 - `2026-12-24` **[Stilldesk](https://chase5ws.com/#readme-stilldesk)** Sweep leftover test preference files after the test run (+4 more)
 - `2026-12-24` **[ASC Cat Samurai Bot](https://chase5ws.com/#readme-asc-cat-samurai-bot)** 16 commits
 - `2026-12-24` **[OwOlook](https://chase5ws.com/#readme-owolook)** Run tests in CI, use the current repo name in links
@@ -78,7 +78,7 @@ All 30 projects; open any README on [chase5ws.com](https://chase5ws.com).
 | Project | What it is | Source | Created · latest commit |
 |---|---|---|---|
 | <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-app.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai App | ASC NFT dApp on Polygon for minting, revealing, equipping and trading; vanilla JS. | Private | 2026-10-20 · [README](https://chase5ws.com/#readme-asc-cat-samurai-app)<br>2026-12-25 13:42 · `38c92b7`<br>更新過期註記：專案路徑改成 ~/code |
-| <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai Bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2024-05-12 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot)<br>2026-12-25 13:42 · `07b09f9`<br>更新過期註記：專案路徑與部署間隔 |
+| <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai Bot | Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js. | Private | 2024-05-12 · [README](https://chase5ws.com/#readme-asc-cat-samurai-bot)<br>2026-12-25 17:57 · `23fb2c8`<br>Merge branch 'claude/lucid-davinci-iac6xh'：玩家體驗階段 1、身亡與賭坊、總舵來信、後台介面統一 |
 | <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-contracts.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai Smart Contracts | Four ASC contracts on Polygon: points vault, NFT, accessories and marketplace; Solidity. | Private | 2022-10-10 · [README](https://chase5ws.com/#readme-asc-cat-samurai-contracts)<br>2026-12-20 15:09 · `efe3c1f`<br>build-deploy-web: one CONTRACTS table for artifacts and verify files |
 | <img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-metadata.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Cat Samurai Metadata Host | Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow. | Private | 2026-10-25 · [README](https://chase5ws.com/#readme-asc-cat-samurai-metadata)<br>2026-12-21 09:34 · `b87179f`<br>sync v2: 2026-12-21T01:34Z |
 | <img src="https://chase5ws.com/os/icons/repos/asc-free-allowlist-contract.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ASC Free Allowlist Contract | Tutorial for the ASC ERC-721 allowlist mint contract; Solidity 0.8.20 + OpenZeppelin v5. | Private | 2024-03-16 · [README](https://chase5ws.com/#readme-asc-free-allowlist-contract)<br>2026-12-20 17:31 · `ee4158c`<br>Fix publicMint(): mint one token for 20 ETH; clearer revert messages; withdraw(… |
