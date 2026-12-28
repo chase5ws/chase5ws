@@ -1,13 +1,24 @@
 ### Hi, I’m Chase
 
-> Product-minded Software Engineer in Hsinchu, Taiwan (PM background × SWE/DevOps). I define the problem like a PM and ship it like an engineer.
+> AI Platform Engineer based in Hsinchu, Taiwan. I build MCP servers and multi-agent systems and ship them to production — architecture, code, deployment and operations, end to end. Earlier I led a 5–8 person product team, so I define the problem before I build the system.
 > Everything I’m working on lives on my desktop at **[chase5ws.com](https://chase5ws.com/)**: open **Projects** and pick **Live** to try the running sites.
 
-<a href="https://chase5ws.com/"><img src="https://chase5ws.com/assets/site-preview.png?v=20261219" width="100%" alt="ChaseOS, my desktop in the browser: click to open chase5ws.com"></a>
+<a href="https://chase5ws.com/"><img src="https://chase5ws.com/assets/site-preview.png?v=20261228" width="100%" alt="ChaseOS, my desktop in the browser: click to open chase5ws.com"></a>
 
-Currently IT Infrastructure Engineer at Korrnell Hsinchu International Academy; before that, automation and IT for Micron and TSMC suppliers, and product management at Tagtoo. Open to Software Engineer and DevOps roles in Hsinchu, Taipei or remote: [LinkedIn](https://www.linkedin.com/in/chase5ws/) or [email](mailto:support@chase5ws.com).
+Currently: building AI systems (MemoryHub MCP, CrewDeck) and automation at an international academy in Hsinchu.
 
-Thanks for stopping by.
+Open to AI Platform / Forward Deployed / DevOps roles in Hsinchu, Taipei or remote: [LinkedIn](https://www.linkedin.com/in/chase5ws/) or [email](mailto:support@chase5ws.com).
+
+## Featured
+
+- **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)**: MCP server sharing memory, handoffs and lessons across AI coding tools.
+- **CrewDeck**: Mac app that runs a whole AI team from one place: Claude, Gemini, Copilot and a local Qwen model.
+- **[OwOlook](https://chase5ws.com/#readme-owolook)**: Chrome extension that turns 9 websites into an Outlook-style inbox. Open source.
+- **[ChaseOS](https://chase5ws.com/)**: my desktop-in-the-browser site that keeps every project, README and intro deck in sync.
+
+## Background
+
+Senior software engineer across AI systems, automation and cloud deployment (semiconductor supply chain: Micron / TSMC suppliers). Before engineering, two years leading product at Tagtoo (5–8 person team).
 
 ## Projects
 
