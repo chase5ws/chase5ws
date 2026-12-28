@@ -13,7 +13,7 @@ Open to AI Platform / Forward Deployed / DevOps roles in Hsinchu, Taipei or remo
 
 - **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)**: MCP server sharing memory, handoffs and lessons across AI coding tools.
 - **CrewDeck**: Mac app that runs a whole AI team from one place: Claude, Gemini, Copilot and a local Qwen model.
-- **[OwOlook](https://chase5ws.com/#readme-owolook)**: Chrome extension that turns 9 websites into an Outlook-style inbox. Open source.
+- **[SlackerMod](https://chase5ws.com/#readme-slackermod)**: Chrome extension that turns 9 websites into an Outlook-style inbox. Open source.
 - **[ChaseOS](https://chase5ws.com/)**: my desktop-in-the-browser site that keeps every project, README and intro deck in sync.
 
 ## Background
@@ -56,7 +56,7 @@ Senior software engineer across AI systems, automation and cloud deployment (sem
 <tr><td colspan="2">↳ <code>README: keep only decisions with a stated motive</code></td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-app.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-app">ASC Cat Samurai App</a></td><td>ASC NFT dApp on Polygon for minting, revealing, equipping and trading; vanilla JS.</td><td>2026-10-20</td></tr>
 <tr><td colspan="2">↳ <code>README: keep only decisions with a stated motive</code></td><td>2026-12-28</td></tr>
-<tr><td><img src="https://chase5ws.com/os/icons/repos/owolook.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <b><a href="https://chase5ws.com/#readme-owolook">OwOlook</a></b></td><td>Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included. Open source.</td><td>2026-12-15</td></tr>
+<tr><td><img src="https://chase5ws.com/os/icons/repos/slackermod.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <b><a href="https://chase5ws.com/#readme-slackermod">SlackerMod</a></b></td><td>Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included. Open source.</td><td>2026-12-15</td></tr>
 <tr><td colspan="2">↳ <code>README: keep only decisions with a stated motive</code></td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/timesheet-charts.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-timesheet-charts">TimeSheet Charts</a></td><td>Tkinter tool that turns Excel timesheets into weighted charts and formatted reports.</td><td>2026-02-13</td></tr>
 <tr><td colspan="2">↳ <code>README: keep only decisions with a stated motive</code></td><td>2026-12-28</td></tr>
