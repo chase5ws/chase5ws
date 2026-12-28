@@ -19,6 +19,8 @@ Thanks for stopping by.
 <tr><th>Project</th><th>What it is · Latest commit</th><th>Created · Updated</th></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/crewdeck.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <b>CrewDeck</b></td><td>Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work.</td><td>2026-12-23</td></tr>
 <tr><td colspan="2">↳ —</td><td>2026-12-28</td></tr>
+<tr><td><img src="https://chase5ws.com/os/icons/repos/stilldesk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-stilldesk">Stilldesk</a></td><td>A clean desktop and a better Dock for every Mac display. Menu bar app and CLI, free and open source.</td><td>2026-12-23</td></tr>
+<tr><td colspan="2">↳ <code>Dock: open settings from a distributed notification, and show the window even u…</code></td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/tooldock.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ToolDock</td><td>Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js.</td><td>2026-12-07</td></tr>
 <tr><td colspan="2">↳ —</td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/memoryhub-mcp.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <b><a href="https://chase5ws.com/#readme-memoryhub-mcp">MemoryHub MCP</a></b></td><td>MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on cloud host.</td><td>2026-11-10</td></tr>
@@ -44,8 +46,6 @@ Thanks for stopping by.
 <tr><td><img src="https://chase5ws.com/os/icons/repos/owolook.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <b><a href="https://chase5ws.com/#readme-owolook">OwOlook</a></b></td><td>Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included. Open source.</td><td>2026-12-15</td></tr>
 <tr><td colspan="2">↳ <code>README: keep only decisions with a stated motive</code></td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/timesheet-charts.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-timesheet-charts">TimeSheet Charts</a></td><td>Tkinter tool that turns Excel timesheets into weighted charts and formatted reports.</td><td>2026-02-13</td></tr>
-<tr><td colspan="2">↳ <code>README: keep only decisions with a stated motive</code></td><td>2026-12-28</td></tr>
-<tr><td><img src="https://chase5ws.com/os/icons/repos/stilldesk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-stilldesk">Stilldesk</a></td><td>A clean desktop and a better Dock for every Mac display. Menu bar app and CLI, free and open source.</td><td>2026-12-23</td></tr>
 <tr><td colspan="2">↳ <code>README: keep only decisions with a stated motive</code></td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/seatgate-forms.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-seatgate-forms">SeatGate Forms</a></td><td>Google Forms quota manager with seat caps, auto open/close and waitlists; Node.js + SQLite.</td><td>2026-09-29</td></tr>
 <tr><td colspan="2">↳ <code>README: keep only decisions with a stated motive</code></td><td>2026-12-28</td></tr>
