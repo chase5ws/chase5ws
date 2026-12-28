@@ -17,16 +17,18 @@ Thanks for stopping by.
 
 <table>
 <tr><th>Project</th><th>What it is · Latest commit</th><th>Created · Updated</th></tr>
-<tr><td><img src="https://chase5ws.com/os/icons/repos/tooldock.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ToolDock</td><td>Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js.</td><td>2026-12-07</td></tr>
-<tr><td colspan="2">↳ —</td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/crewdeck.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <b>CrewDeck</b></td><td>Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work.</td><td>2026-12-23</td></tr>
+<tr><td colspan="2">↳ —</td><td>2026-12-28</td></tr>
+<tr><td><img src="https://chase5ws.com/os/icons/repos/seatgate-forms.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-seatgate-forms">SeatGate Forms</a></td><td>Google Forms quota manager with seat caps, auto open/close and waitlists; Node.js + SQLite.</td><td>2026-09-29</td></tr>
+<tr><td colspan="2">↳ <code>Roster export: add 要重選 column and header filter</code></td><td>2026-12-28</td></tr>
+<tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-bot">ASC Cat Samurai Bot</a></td><td>Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js.</td><td>2024-05-12</td></tr>
+<tr><td colspan="2">↳ <code>以前手動給的 VIP 自動補進後台名單</code></td><td>2026-12-28</td></tr>
+<tr><td><img src="https://chase5ws.com/os/icons/repos/tooldock.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ToolDock</td><td>Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js.</td><td>2026-12-07</td></tr>
 <tr><td colspan="2">↳ —</td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/stilldesk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-stilldesk">Stilldesk</a></td><td>A clean desktop and a better Dock for every Mac display. Menu bar app and CLI, free and open source.</td><td>2026-12-23</td></tr>
 <tr><td colspan="2">↳ <code>Dock: open settings from a distributed notification, and show the window even u…</code></td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/memoryhub-mcp.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <b><a href="https://chase5ws.com/#readme-memoryhub-mcp">MemoryHub MCP</a></b></td><td>MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on cloud host.</td><td>2026-11-10</td></tr>
 <tr><td colspan="2">↳ <code>CHANGELOG：setup-tool 風扇改由 CrewDeck 負責</code></td><td>2026-12-28</td></tr>
-<tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-bot">ASC Cat Samurai Bot</a></td><td>Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js.</td><td>2024-05-12</td></tr>
-<tr><td colspan="2">↳ <code>VIP 沒有 NFT 就直接收回，手動給的改由後台「加入貴賓」</code></td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/multi-html-remote-desk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Multi HTML Remote Desk</td><td>Self-hosted MeshCentral remote desk for many PCs; home server + secure tunnel.</td><td>2026-11-26</td></tr>
 <tr><td colspan="2">↳ —</td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/tabcanvas.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-tabcanvas">TabCanvas</a></td><td>Chrome new-tab live wallpaper with video, GIF, YouTube and a theme designer; MV3.</td><td>2026-11-10</td></tr>
@@ -46,8 +48,6 @@ Thanks for stopping by.
 <tr><td><img src="https://chase5ws.com/os/icons/repos/owolook.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <b><a href="https://chase5ws.com/#readme-owolook">OwOlook</a></b></td><td>Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included. Open source.</td><td>2026-12-15</td></tr>
 <tr><td colspan="2">↳ <code>README: keep only decisions with a stated motive</code></td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/timesheet-charts.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-timesheet-charts">TimeSheet Charts</a></td><td>Tkinter tool that turns Excel timesheets into weighted charts and formatted reports.</td><td>2026-02-13</td></tr>
-<tr><td colspan="2">↳ <code>README: keep only decisions with a stated motive</code></td><td>2026-12-28</td></tr>
-<tr><td><img src="https://chase5ws.com/os/icons/repos/seatgate-forms.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-seatgate-forms">SeatGate Forms</a></td><td>Google Forms quota manager with seat caps, auto open/close and waitlists; Node.js + SQLite.</td><td>2026-09-29</td></tr>
 <tr><td colspan="2">↳ <code>README: keep only decisions with a stated motive</code></td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/roadwork-map.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-roadwork-map">RoadWork Map</a></td><td>Taiwan roadworks map showing freeway and city works near you; Node.js, Leaflet, open data.</td><td>2026-10-30</td></tr>
 <tr><td colspan="2">↳ <code>README: keep only decisions with a stated motive</code></td><td>2026-12-28</td></tr>
