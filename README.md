@@ -32,7 +32,7 @@ AI Platform Engineer working across AI systems, automation and cloud deployment 
 <tr><td colspan="2">↳ —</td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/tooldock.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ToolDock</td><td>Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js.</td><td>2026-12-07</td></tr>
 <tr><td colspan="2">↳ —</td><td>2026-12-28</td></tr>
-<tr><td><img src="https://chase5ws.com/os/icons/repos/slackermod.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <b><a href="https://chase5ws.com/#readme-slackermod">SlackerMod</a></b></td><td>Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included. Open source.</td><td>2026-12-15</td></tr>
+<tr><td><img src="https://chase5ws.com/os/icons/repos/slackermod.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-slackermod">SlackerMod</a></td><td>Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included. Open source.</td><td>2026-12-15</td></tr>
 <tr><td colspan="2">↳ <code>Add the privacy policy for the Chrome Web Store listing</code></td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/memoryhub-mcp.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <b><a href="https://chase5ws.com/#readme-memoryhub-mcp">MemoryHub MCP</a></b></td><td>MCP server sharing memory, handoffs and lessons across AI coding tools; Node.js on cloud host.</td><td>2026-11-10</td></tr>
 <tr><td colspan="2">↳ <code>檢查表跟上實際排程：移除已取消的 agy-probe、copilot-quota，加入 CrewDeck 的工作，不再建議刪除多餘排程</code></td><td>2026-12-28</td></tr>
