@@ -31,9 +31,9 @@ Senior software engineer across AI systems, automation and cloud deployment (sem
 <tr><td><img src="https://chase5ws.com/os/icons/repos/crewdeck.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <b>CrewDeck</b></td><td>Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work.</td><td>2026-12-23</td></tr>
 <tr><td colspan="2">↳ —</td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/seatgate-forms.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-seatgate-forms">SeatGate Forms</a></td><td>Google Forms quota manager with seat caps, auto open/close and waitlists; Node.js + SQLite.</td><td>2026-09-29</td></tr>
-<tr><td colspan="2">↳ <code>Roster export: add 要重選 column and header filter</code></td><td>2026-12-28</td></tr>
+<tr><td colspan="2">↳ <code>Roster export: second sheet of non-admitted people with selectable columns</code></td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-bot">ASC Cat Samurai Bot</a></td><td>Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js.</td><td>2024-05-12</td></tr>
-<tr><td colspan="2">↳ <code>以前手動給的 VIP 自動補進後台名單</code></td><td>2026-12-28</td></tr>
+<tr><td colspan="2">↳ <code>Pets are met while playing instead of spawning in channels, with different spec…</code></td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/tooldock.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> ToolDock</td><td>Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js.</td><td>2026-12-07</td></tr>
 <tr><td colspan="2">↳ —</td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/stilldesk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-stilldesk">Stilldesk</a></td><td>A clean desktop and a better Dock for every Mac display. Menu bar app and CLI, free and open source.</td><td>2026-12-23</td></tr>
