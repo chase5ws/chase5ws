@@ -22,7 +22,7 @@ Thanks for stopping by.
 <tr><td><img src="https://chase5ws.com/os/icons/repos/crewdeck.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <b>CrewDeck</b></td><td>Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work.</td><td>2026-12-23</td></tr>
 <tr><td colspan="2">↳ —</td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-bot">ASC Cat Samurai Bot</a></td><td>Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js.</td><td>2024-05-12</td></tr>
-<tr><td colspan="2">↳ <code>Merge remote-tracking branch 'origin/main' into claude/lucid-davinci-iac6xh</code></td><td>2026-12-28</td></tr>
+<tr><td colspan="2">↳ <code>VIP 沒有 NFT 就直接收回，手動給的改由後台「加入貴賓」</code></td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/multi-html-remote-desk.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> Multi HTML Remote Desk</td><td>Self-hosted MeshCentral remote desk for many PCs; home server + secure tunnel.</td><td>2026-11-26</td></tr>
 <tr><td colspan="2">↳ —</td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/tabcanvas.png?v=20261220" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-tabcanvas">TabCanvas</a></td><td>Chrome new-tab live wallpaper with video, GIF, YouTube and a theme designer; MV3.</td><td>2026-11-10</td></tr>
