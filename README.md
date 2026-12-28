@@ -1,9 +1,11 @@
 ### Hi, I’m Chase
 
+**AI Platform Engineer | MCP & Multi-Agent Systems · Python · CI/CD · Cloud Deployment | Hsinchu / Remote**
+
 > AI Platform Engineer based in Hsinchu, Taiwan. I build MCP servers and multi-agent systems and ship them to production — architecture, code, deployment and operations, end to end. Earlier I led a 5–8 person product team, so I define the problem before I build the system.
 > Everything I’m working on lives on my desktop at **[chase5ws.com](https://chase5ws.com/)**: open **Projects** and pick **Live** to try the running sites.
 
-<a href="https://chase5ws.com/"><img src="https://chase5ws.com/assets/site-preview.png?v=20261228" width="100%" alt="ChaseOS, my desktop in the browser: click to open chase5ws.com"></a>
+<a href="https://chase5ws.com/"><img src="https://chase5ws.com/assets/site-preview.png?v=2026122802" width="100%" alt="ChaseOS, my desktop in the browser: click to open chase5ws.com"></a>
 
 Currently: building AI systems (MemoryHub MCP, CrewDeck) and automation at an international academy in Hsinchu.
 
@@ -13,8 +15,6 @@ Open to AI Platform / Forward Deployed / DevOps roles in Hsinchu, Taipei or remo
 
 - **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)**: MCP server sharing memory, handoffs and lessons across AI coding tools.
 - **CrewDeck**: Mac app that runs a whole AI team from one place: Claude, Gemini, Copilot and a local Qwen model.
-- **[SlackerMod](https://chase5ws.com/#readme-slackermod)**: Chrome extension that turns 9 websites into an Outlook-style inbox. Open source.
-- **[ASC Cat Samurai](https://asc.chase5ws.com)**: community product line on Polygon: Discord bot, dApp and Solidity contracts.
 
 ## Background
 
@@ -90,10 +90,3 @@ AI Platform Engineer working across AI systems, automation and cloud deployment 
 <tr><td colspan="2">↳ <code>README: keep only decisions with a recorded reason</code></td><td>2026-12-25</td></tr>
 </table>
 <!-- works:end -->
-
-<a href="https://www.youtube.com/playlist?list=PLefoBv28U_vI"><img align="left" width="47%" src="https://chase5ws.com/metrics/media-music.svg" alt="Suggested tracks from my YouTube playlist"></a>
-<a href="https://anilist.co/user/chase5ws/"><img align="right" width="47%" src="https://chase5ws.com/metrics/media-characters.svg" alt="Favourite characters on AniList"></a>
-<a href="https://anilist.co/user/chase5ws/animelist"><img align="right" width="47%" src="https://chase5ws.com/metrics/media-anime.svg" alt="Favourite anime on AniList"></a>
-<a href="https://anilist.co/user/chase5ws/mangalist"><img align="left" width="47%" src="https://chase5ws.com/metrics/media-manga.svg" alt="Favourite manga on AniList"></a>
-
-<img width="100%" height="1" alt="" src="https://chase5ws.com/metrics/placeholder.svg">
