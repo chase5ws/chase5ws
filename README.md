@@ -14,11 +14,11 @@ Open to AI Platform / Forward Deployed / DevOps roles in Hsinchu, Taipei or remo
 - **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)**: MCP server sharing memory, handoffs and lessons across AI coding tools.
 - **CrewDeck**: Mac app that runs a whole AI team from one place: Claude, Gemini, Copilot and a local Qwen model.
 - **[SlackerMod](https://chase5ws.com/#readme-slackermod)**: Chrome extension that turns 9 websites into an Outlook-style inbox. Open source.
-- **[ChaseOS](https://chase5ws.com/)**: my desktop-in-the-browser site that keeps every project, README and intro deck in sync.
+- **[ASC Cat Samurai](https://asc.chase5ws.com)**: community product line on Polygon: Discord bot, dApp and Solidity contracts.
 
 ## Background
 
-Senior software engineer across AI systems, automation and cloud deployment (semiconductor supply chain: Micron / TSMC suppliers). Before engineering, two years leading product at Tagtoo (5–8 person team).
+AI Platform Engineer working across AI systems, automation and cloud deployment (semiconductor supply chain: Micron / TSMC suppliers). Before engineering, two years leading product at Tagtoo (5–8 person team).
 
 ## Projects
 
