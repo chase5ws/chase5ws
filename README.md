@@ -16,6 +16,8 @@ Open to AI Platform / Forward Deployed / DevOps roles in Hsinchu, Taipei or remo
 - **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)**: MCP server sharing memory, handoffs and lessons across AI coding tools.
 - **CrewDeck**: Mac app that runs a whole AI team from one place: Claude, Gemini, Copilot and a local Qwen model.
 
+Both are private codebases: architecture, design decisions, slides and test results are on [chase5ws.com](https://chase5ws.com/), and a walkthrough is available in interview.
+
 ## Background
 
 AI Platform Engineer working across AI systems, automation and cloud deployment (semiconductor supply chain: Micron / TSMC suppliers). Before engineering, two years leading product at Tagtoo (5–8 person team).
