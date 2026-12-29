@@ -7,13 +7,13 @@
 
 <a href="https://chase5ws.com/"><img src="https://chase5ws.com/assets/site-preview.png?v=2026122802" width="100%" alt="ChaseOS, my desktop in the browser: click to open chase5ws.com"></a>
 
-Currently: building AI systems (MemoryHub MCP, CrewDeck) and automation at an international academy in Hsinchu.
+Currently: building AI systems (TrainedByChase, CrewDeck) and automation at an international academy in Hsinchu.
 
 Open to AI Platform / Forward Deployed / DevOps roles in Hsinchu, Taipei or remote: [LinkedIn](https://www.linkedin.com/in/chase5ws/) or [email](mailto:support@chase5ws.com).
 
 ## Featured
 
-- **[MemoryHub MCP](https://chase5ws.com/#readme-memoryhub-mcp)**: MCP server sharing memory, handoffs and lessons across AI coding tools.
+- **[TrainedByChase](https://chase5ws.com/#readme-trained-by-chase)**: AI skills and rules tuned by Chase; add one URL and any MCP-capable AI can use them. [Source](https://github.com/chase5ws/trained-by-chase).
 - **[CrewDeck](https://chase5ws.com/#projects)**: Mac app that runs a whole AI team from one place: Claude, Gemini, Copilot and a local Qwen model.
 
 CrewDeck is a private codebase: its architecture, failover rules and test results are on [chase5ws.com](https://chase5ws.com/#projects), and a walkthrough is available in interview.
