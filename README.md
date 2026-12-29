@@ -9,7 +9,7 @@
 
 Currently: building AI systems (TrainedByChase, CrewDeck) and automation at an international academy in Hsinchu.
 
-Open to AI Platform / Forward Deployed / DevOps roles in Hsinchu, Taipei or remote: [LinkedIn](https://www.linkedin.com/in/chase5ws/) or [email](mailto:support@chase5ws.com).
+Based in Hsinchu · Open to AI Platform / Forward Deployed / DevOps roles · Remote elsewhere: [LinkedIn](https://www.linkedin.com/in/chase5ws/) or [email](mailto:support@chase5ws.com).
 
 ## Featured
 
