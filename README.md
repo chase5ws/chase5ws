@@ -31,11 +31,13 @@ AI Platform Engineer working across AI systems, automation and cloud deployment 
 <table>
 <tr><th>Project</th><th>What it is · Latest commit</th><th>Created · Updated</th></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/crewdeck.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <b>CrewDeck</b></td><td>Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work.</td><td>2026-12-23</td></tr>
-<tr><td colspan="2">↳ <code>Share pictures and videos in chats and keep them apart from qwen's web and desk…</code></td><td>2026-12-31</td></tr>
-<tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-bot">ASC Cat Samurai Bot</a></td><td>Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js.</td><td>2024-05-12</td></tr>
-<tr><td colspan="2">↳ <code>戰鬥畫面：歷練、組隊副本、首領討伐改成像素框戰鬥圖</code></td><td>2026-12-31</td></tr>
+<tr><td colspan="2">↳ <code>Say what a calendar request lacks and refresh the copies of the separate repos</code></td><td>2026-12-31</td></tr>
+<tr><td><img src="https://chase5ws.com/os/icons/repos/pick5-weekly.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-pick5-weekly">Pick5 Weekly</a></td><td>Weekly five-stock picks with TradingView widgets, AI analysis and price alerts.</td><td>2026-12-15</td></tr>
+<tr><td colspan="2">↳ <code>Let users link their own TradingView, check logins on save, pace TradingView re…</code></td><td>2026-12-31</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/trained-by-chase.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <b><a href="https://chase5ws.com/#readme-trained-by-chase">TrainedByChase</a></b></td><td>AI skills and rules tuned by Chase; add one URL and any MCP-capable AI can use them. Open source.</td><td>2026-12-29</td></tr>
-<tr><td colspan="2">↳ <code>Explain why each version changed, what it cost and what the tests showed</code></td><td>2026-12-31</td></tr>
+<tr><td colspan="2">↳ <code>Run a small test first and the full exam only when the new version scores higher</code></td><td>2026-12-31</td></tr>
+<tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-bot">ASC Cat Samurai Bot</a></td><td>Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js.</td><td>2024-05-12</td></tr>
+<tr><td colspan="2">↳ <code>戰鬥動畫放進框裡只生成一次；歷練對手不再換人，寵物站在他下面</code></td><td>2026-12-31</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/stilldesk.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-stilldesk">Stilldesk</a></td><td>A clean desktop and a better Dock for every Mac display. Menu bar app and CLI, free and open source.</td><td>2026-12-23</td></tr>
 <tr><td colspan="2">↳ <code>Rename BareDesk to Stilldesk in promo image</code></td><td>2026-12-31</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/tooldock.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> ToolDock</td><td>Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js.</td><td>2026-12-07</td></tr>
@@ -66,8 +68,6 @@ AI Platform Engineer working across AI systems, automation and cloud deployment 
 <tr><td colspan="2">↳ <code>Merge FCN 日報整體時限與舊報價時間標示（F1、F7）</code></td><td>2026-12-21</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/tabcanvas.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-tabcanvas">TabCanvas</a></td><td>Chrome new-tab live wallpaper with video, GIF, YouTube and a theme designer; MV3.</td><td>2026-11-10</td></tr>
 <tr><td colspan="2">↳ <code>chore: note auto-deploy source in robots.txt</code></td><td>2026-12-21</td></tr>
-<tr><td><img src="https://chase5ws.com/os/icons/repos/pick5-weekly.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-pick5-weekly">Pick5 Weekly</a></td><td>Weekly five-stock picks with TradingView widgets, AI analysis and price alerts.</td><td>2026-12-15</td></tr>
-<tr><td colspan="2">↳ <code>Add optional Cloudflare Turnstile human check to login</code></td><td>2026-12-20</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/assetsheet-auditor.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-assetsheet-auditor">AssetSheet Auditor</a></td><td>Python + Tkinter tool for Excel IT asset inventory with dropdowns and auto reports.</td><td>2025-05-23</td></tr>
 <tr><td colspan="2">↳ <code>Write each value under the target column with the same header name</code></td><td>2026-12-20</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/excel2discord-poster.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-excel2discord-poster">Excel2Discord Poster</a></td><td>Python + Flask tool sending scheduled Discord messages loaded from Excel.</td><td>2025-01-31</td></tr>
