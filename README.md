@@ -30,10 +30,10 @@ AI Platform Engineer working across AI systems, automation and cloud deployment 
 
 <table>
 <tr><th>Project</th><th>What it is · Latest commit</th><th>Created · Updated</th></tr>
+<tr><td><img src="https://chase5ws.com/os/icons/repos/trained-by-chase.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <b><a href="https://chase5ws.com/#readme-trained-by-chase">TrainedByChase</a></b></td><td>AI skills and rules tuned by Chase; add one URL and any MCP-capable AI can use them. Open source.</td><td>2026-12-29</td></tr>
+<tr><td colspan="2">↳ <code>Open the site on the Benchmark tab and keep the version scores there only</code></td><td>2026-12-31</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/crewdeck.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <b>CrewDeck</b></td><td>Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work.</td><td>2026-12-23</td></tr>
 <tr><td colspan="2">↳ <code>Widen the sidebar, enlarge chat titles and the waiting mark</code></td><td>2026-12-31</td></tr>
-<tr><td><img src="https://chase5ws.com/os/icons/repos/trained-by-chase.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <b><a href="https://chase5ws.com/#readme-trained-by-chase">TrainedByChase</a></b></td><td>AI skills and rules tuned by Chase; add one URL and any MCP-capable AI can use them. Open source.</td><td>2026-12-29</td></tr>
-<tr><td colspan="2">↳ <code>Show what each version is best at, scored out of 10, and drop the combined score</code></td><td>2026-12-31</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/tooldock.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> ToolDock</td><td>Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js.</td><td>2026-12-07</td></tr>
 <tr><td colspan="2">↳ —</td><td>2026-12-31</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/stilldesk.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-stilldesk">Stilldesk</a></td><td>A clean desktop and a better Dock for every Mac display. Menu bar app and CLI, free and open source.</td><td>2026-12-23</td></tr>
