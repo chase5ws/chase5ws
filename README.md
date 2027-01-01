@@ -30,6 +30,10 @@ AI Platform Engineer working across AI systems, automation and cloud deployment 
 
 <table>
 <tr><th>Project</th><th>What it is · Latest commit</th><th>Created · Updated</th></tr>
+<tr><td><img src="https://chase5ws.com/os/icons/repos/multi-html-remote-desk.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> Multi HTML Remote Desk</td><td>Self-hosted MeshCentral remote desk for many PCs; home server + secure tunnel.</td><td>2026-11-26</td></tr>
+<tr><td colspan="2">↳ —</td><td>2027-01-01</td></tr>
+<tr><td><img src="https://chase5ws.com/os/icons/repos/tooldock.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> ToolDock</td><td>Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js.</td><td>2026-12-07</td></tr>
+<tr><td colspan="2">↳ —</td><td>2027-01-01</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/crewdeck.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <b>CrewDeck</b></td><td>Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work.</td><td>2026-12-23</td></tr>
 <tr><td colspan="2">↳ <code>全域指示與團隊說明改成新的派工分工</code></td><td>2027-01-01</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-bot">ASC Cat Samurai Bot</a></td><td>Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js.</td><td>2024-05-12</td></tr>
@@ -40,14 +44,10 @@ AI Platform Engineer working across AI systems, automation and cloud deployment 
 <tr><td colspan="2">↳ <code>Run a small test first and the full exam only when the new version scores higher</code></td><td>2026-12-31</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/stilldesk.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-stilldesk">Stilldesk</a></td><td>A clean desktop and a better Dock for every Mac display. Menu bar app and CLI, free and open source.</td><td>2026-12-23</td></tr>
 <tr><td colspan="2">↳ <code>Rename BareDesk to Stilldesk in promo image</code></td><td>2026-12-31</td></tr>
-<tr><td><img src="https://chase5ws.com/os/icons/repos/tooldock.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> ToolDock</td><td>Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js.</td><td>2026-12-07</td></tr>
-<tr><td colspan="2">↳ —</td><td>2026-12-31</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/slackermod.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-slackermod">SlackerMod</a></td><td>Turn YouTube, Facebook, Reddit, X and more into a fake Outlook inbox — boss key included. Open source.</td><td>2026-12-15</td></tr>
 <tr><td colspan="2">↳ <code>Add the privacy policy for the Chrome Web Store listing</code></td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/seatgate-forms.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-seatgate-forms">SeatGate Forms</a></td><td>Google Forms quota manager with seat caps, auto open/close and waitlists; Node.js + SQLite.</td><td>2026-09-29</td></tr>
 <tr><td colspan="2">↳ <code>Roster download: pick columns in a dialog before downloading</code></td><td>2026-12-28</td></tr>
-<tr><td><img src="https://chase5ws.com/os/icons/repos/multi-html-remote-desk.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> Multi HTML Remote Desk</td><td>Self-hosted MeshCentral remote desk for many PCs; home server + secure tunnel.</td><td>2026-11-26</td></tr>
-<tr><td colspan="2">↳ —</td><td>2026-12-28</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/roadwork-map.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-roadwork-map">RoadWork Map</a></td><td>Taiwan roadworks map showing freeway and city works near you; Node.js, Leaflet, open data.</td><td>2026-10-30</td></tr>
 <tr><td colspan="2">↳ <code>改為 Cloudflare Pages 靜態展示版：資料凍結、網址改 roadworkmap.chase5ws.com</code></td><td>2026-12-26</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/buzzscope.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-buzzscope">BuzzScope</a></td><td>Read-only demo of trending headlines with jieba keywords and word clouds; Django.</td><td>2026-10-25</td></tr>
