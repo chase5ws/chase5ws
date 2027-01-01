@@ -30,6 +30,8 @@ AI Platform Engineer working across AI systems, automation and cloud deployment 
 
 <table>
 <tr><th>Project</th><th>What it is · Latest commit</th><th>Created · Updated</th></tr>
+<tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-metadata.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-metadata">ASC Cat Samurai Metadata Host</a></td><td>Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow.</td><td>2026-10-25</td></tr>
+<tr><td colspan="2">↳ <code>sync v2: 2027-01-01T01:16Z</code></td><td>2027-01-01</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/multi-html-remote-desk.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> Multi HTML Remote Desk</td><td>Self-hosted MeshCentral remote desk for many PCs; home server + secure tunnel.</td><td>2026-11-26</td></tr>
 <tr><td colspan="2">↳ —</td><td>2027-01-01</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/tooldock.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> ToolDock</td><td>Personal web toolbox for files, images, PDFs, web capture, bookmarks and 2FA; Node.js.</td><td>2026-12-07</td></tr>
@@ -52,8 +54,6 @@ AI Platform Engineer working across AI systems, automation and cloud deployment 
 <tr><td colspan="2">↳ <code>改為 Cloudflare Pages 靜態展示版：資料凍結、網址改 roadworkmap.chase5ws.com</code></td><td>2026-12-26</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/buzzscope.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-buzzscope">BuzzScope</a></td><td>Read-only demo of trending headlines with jieba keywords and word clouds; Django.</td><td>2026-10-25</td></tr>
 <tr><td colspan="2">↳ <code>網站改成固定顯示最後抓取的資料：建置只用快照、footer 標示最後抓取時間、移除每日重建</code></td><td>2026-12-26</td></tr>
-<tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-metadata.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-metadata">ASC Cat Samurai Metadata Host</a></td><td>Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow.</td><td>2026-10-25</td></tr>
-<tr><td colspan="2">↳ <code>Sync V2 NFT: run once a day instead of every 10 minutes (save Actions minutes)</code></td><td>2026-12-26</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-app.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-app">ASC Cat Samurai App</a></td><td>ASC NFT dApp on Polygon for minting, revealing, equipping and trading; vanilla JS.</td><td>2026-10-20</td></tr>
 <tr><td colspan="2">↳ <code>更新過期註記：專案路徑改成 ~/code</code></td><td>2026-12-25</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/docker-backup-kit.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-docker-backup-kit">Docker Backup Kit</a></td><td>Encrypted backup and one-command restore for Docker Compose services. Open source.</td><td>2026-12-24</td></tr>
