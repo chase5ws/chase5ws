@@ -30,6 +30,8 @@ AI Platform Engineer working across AI systems, automation and cloud deployment 
 
 <table>
 <tr><th>Project</th><th>What it is · Latest commit</th><th>Created · Updated</th></tr>
+<tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-bot">ASC Cat Samurai Bot</a></td><td>Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js.</td><td>2024-05-12</td></tr>
+<tr><td colspan="2">↳ <code>加 6 個新種族：程式和圖片清單，有圖才開放</code></td><td>2027-01-01</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-metadata.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-metadata">ASC Cat Samurai Metadata Host</a></td><td>Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow.</td><td>2026-10-25</td></tr>
 <tr><td colspan="2">↳ <code>sync v2: 2027-01-01T01:16Z</code></td><td>2027-01-01</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/multi-html-remote-desk.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> Multi HTML Remote Desk</td><td>Self-hosted MeshCentral remote desk for many PCs; home server + secure tunnel.</td><td>2026-11-26</td></tr>
@@ -38,8 +40,6 @@ AI Platform Engineer working across AI systems, automation and cloud deployment 
 <tr><td colspan="2">↳ —</td><td>2027-01-01</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/crewdeck.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <b>CrewDeck</b></td><td>Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work.</td><td>2026-12-23</td></tr>
 <tr><td colspan="2">↳ <code>全域指示與團隊說明改成新的派工分工</code></td><td>2027-01-01</td></tr>
-<tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-bot">ASC Cat Samurai Bot</a></td><td>Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js.</td><td>2024-05-12</td></tr>
-<tr><td colspan="2">↳ <code>合併種族頭像、節慶圖和加長的橫幅</code></td><td>2027-01-01</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/pick5-weekly.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-pick5-weekly">Pick5 Weekly</a></td><td>Weekly five-stock picks with TradingView widgets, AI analysis and price alerts.</td><td>2026-12-15</td></tr>
 <tr><td colspan="2">↳ <code>Per-user Claude API keys, analysis banner with follow-up chat, refreshed look</code></td><td>2026-12-31</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/trained-by-chase.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <b><a href="https://chase5ws.com/#readme-trained-by-chase">TrainedByChase</a></b></td><td>AI skills and rules tuned by Chase; add one URL and any MCP-capable AI can use them. Open source.</td><td>2026-12-29</td></tr>
