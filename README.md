@@ -30,10 +30,10 @@ AI Platform Engineer working across AI systems, automation and cloud deployment 
 
 <table>
 <tr><th>Project</th><th>What it is · Latest commit</th><th>Created · Updated</th></tr>
-<tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-bot">ASC Cat Samurai Bot</a></td><td>Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js.</td><td>2024-05-12</td></tr>
-<tr><td colspan="2">↳ <code>飛鴿傳書改名掌門會館，聊天頻道拿掉按鈕，管理移到錦囊密函</code></td><td>2027-01-01</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/crewdeck.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <b>CrewDeck</b></td><td>Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work.</td><td>2026-12-23</td></tr>
-<tr><td colspan="2">↳ <code>排隊的訊息要登入才能送出或收回；引用的交檔行不算；表情符號檔名能下載</code></td><td>2027-01-01</td></tr>
+<tr><td colspan="2">↳ <code>Merge remote-tracking branch 'origin/main' into worktree-agent-a5e8b5f72c557a55e</code></td><td>2027-01-01</td></tr>
+<tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-bot">ASC Cat Samurai Bot</a></td><td>Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js.</td><td>2024-05-12</td></tr>
+<tr><td colspan="2">↳ <code>收服公告移到首領討伐：戰果和收服成功一張卡、首領一張卡</code></td><td>2027-01-01</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-metadata.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-metadata">ASC Cat Samurai Metadata Host</a></td><td>Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow.</td><td>2026-10-25</td></tr>
 <tr><td colspan="2">↳ <code>sync v2: 2027-01-01T01:16Z</code></td><td>2027-01-01</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/multi-html-remote-desk.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> Multi HTML Remote Desk</td><td>Self-hosted MeshCentral remote desk for many PCs; home server + secure tunnel.</td><td>2026-11-26</td></tr>
