@@ -31,9 +31,9 @@ AI Platform Engineer working across AI systems, automation and cloud deployment 
 <table>
 <tr><th>Project</th><th>What it is · Latest commit</th><th>Created · Updated</th></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/crewdeck.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <b>CrewDeck</b></td><td>Mac app that runs a whole AI team from one place: chat with Claude, Gemini, Copilot and a local Qwen model, and follow their work.</td><td>2026-12-23</td></tr>
-<tr><td colspan="2">↳ <code>Set the phone ringtone from the computer, write reminders to a chosen calendar …</code></td><td>2027-01-02</td></tr>
+<tr><td colspan="2">↳ <code>Tidy the phone settings into tabs with step buttons and give the phone app the …</code></td><td>2027-01-02</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-bot.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-bot">ASC Cat Samurai Bot</a></td><td>Modular Discord RPG bot with leveling, economy, PvP and NFT verification; discord.js.</td><td>2024-05-12</td></tr>
-<tr><td colspan="2">↳ <code>Merge branch 'main' of https://github.com/chase5ws/asc-cat-samurai-bot into cla…</code></td><td>2027-01-02</td></tr>
+<tr><td colspan="2">↳ <code>Add personal encounters and main story part two; simplify staff panels</code></td><td>2027-01-02</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/asc-cat-samurai-metadata.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-asc-cat-samurai-metadata">ASC Cat Samurai Metadata Host</a></td><td>Hosts ASC NFT metadata and composite artwork on Cloudflare Pages; Python + Pillow.</td><td>2026-10-25</td></tr>
 <tr><td colspan="2">↳ <code>sync v2: 2027-01-02T01:07Z</code></td><td>2027-01-02</td></tr>
 <tr><td><img src="https://chase5ws.com/os/icons/repos/gemini-app-ai-link.png?v=20270102" width="20" height="20" alt="" align="absmiddle"> <a href="https://chase5ws.com/#readme-gemini-app-ai-link">Gemini App AI Link</a></td><td>Control the Gemini Mac app in the background via CLI and MCP; macOS Accessibility API. Open source.</td><td>2026-12-11</td></tr>
